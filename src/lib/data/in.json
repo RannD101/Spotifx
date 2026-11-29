@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-11-28",
-  "lastUpdated": "2026-11-28T14:56:52.068Z",
+  "weekDate": "2026-11-29",
+  "lastUpdated": "2026-11-29T14:56:22.234Z",
   "tracks": [
     {
       "rank": 1,
@@ -32,7 +32,7 @@
       "title": "Veezha Veera (From \"O.M: Operation Mole\") (w/ Tippu, Arun Srinivasan)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "0cTtcAijZMezfKNEAM2Wr6",
-      "ytMusicId": "CrSqrqG5o-c",
+      "ytMusicId": "wkz07LzGpcY",
       "streams": 0,
       "peak": 3,
       "weeks": 1
@@ -43,7 +43,7 @@
       "title": "Barsaat (w/ Roni)",
       "artist": "Banjaare",
       "spotifyId": "0DpUQ3mpAGy3bYsEKVy6t5",
-      "ytMusicId": "_eZnQzneuKs",
+      "ytMusicId": "dPu3tdsUSVM",
       "streams": 0,
       "peak": 1,
       "weeks": 17
@@ -373,7 +373,7 @@
       "title": "Tu Thodi Der Aur Thehar Ja (w/ Farhan Saeed, Kumaar)",
       "artist": "Shreya Ghoshal",
       "spotifyId": "2Rz2F6KoLH6TtbX4TZ2qcP",
-      "ytMusicId": "xuBwv7yyjR8",
+      "ytMusicId": "UhYYsdOgwKo",
       "streams": 0,
       "peak": 10,
       "weeks": 22
@@ -681,7 +681,7 @@
       "title": "Tu Mil Jaaye (From \"KING\") (w/ Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2g20aO38HBLIpg6NbCrjE3",
-      "ytMusicId": "-e--kG24Ugs",
+      "ytMusicId": "XPDec1vxj6s",
       "streams": 0,
       "peak": 40,
       "weeks": 3
@@ -736,7 +736,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "TKV9C7xa8CA",
+      "ytMusicId": "vW25e7ZlqVs",
       "streams": 0,
       "peak": 45,
       "weeks": 6
@@ -1088,7 +1088,7 @@
       "title": "Veera Veera (From \"OM Chapter 1: Udhiram - The Blood Wood\") [Telugu] (w/ Ritesh G Rao, Kasarla Shyam)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "49lNkTFmQPV69oiogQgGlI",
-      "ytMusicId": "ebrQN6zFBzU",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 99,
       "weeks": 3
@@ -1264,7 +1264,7 @@
       "title": "Teri Meri Kahaani (w/ Manoj Yadav, Arijit Singh)",
       "artist": "Palak Muchhal",
       "spotifyId": "0zQfcBB4obvYUrUNITmyyf",
-      "ytMusicId": "TiP72S9tf7o",
+      "ytMusicId": "a4p8uEIlrmg",
       "streams": 0,
       "peak": 50,
       "weeks": 30
@@ -1275,7 +1275,7 @@
       "title": "Vaaroon (w/ Romy, Ginny Diwan)",
       "artist": "Anand Bhaskar",
       "spotifyId": "4sgYmcu4FKb1ZC6qBlxMiw",
-      "ytMusicId": "pMnCDFzDJZ0",
+      "ytMusicId": "aiR3MSxIww0",
       "streams": 0,
       "peak": 44,
       "weeks": 73
@@ -1429,7 +1429,7 @@
       "title": "Tera Mera Rishta (w/ Mustafa Zahid)",
       "artist": "Pritam",
       "spotifyId": "23T4WcVkvuaAEOgXr848i1",
-      "ytMusicId": "XA_uBJjutgc",
+      "ytMusicId": "kb_6Vz-k7Wc",
       "streams": 0,
       "peak": 12,
       "weeks": 22
@@ -1462,7 +1462,7 @@
       "title": "Mangal Rang (From \"Ramayana\") (w/ Arijit Singh, Shreya Ghoshal, Kumar Vishwas)",
       "artist": "A.R. Rahman",
       "spotifyId": "3B8DYPlLYdqUMlmnFYWqSS",
-      "ytMusicId": "",
+      "ytMusicId": "jx3vD6yWyAE",
       "streams": 0,
       "peak": 112,
       "weeks": 2
@@ -1495,7 +1495,7 @@
       "title": "Maahi (w/ Toshi Sabri)",
       "artist": "Shaarib Toshi",
       "spotifyId": "4bIQXffbALkCC0Xo6aTicP",
-      "ytMusicId": "BQJXRwsKcCQ",
+      "ytMusicId": "KyBwn4yI0eE",
       "streams": 0,
       "peak": 54,
       "weeks": 80
@@ -1616,7 +1616,7 @@
       "title": "Piche Tere (w/ Dishant)",
       "artist": "Kunwarr",
       "spotifyId": "4ZWoJ4tRi74mHHnItB3k9h",
-      "ytMusicId": "sbvvWzE5-iI",
+      "ytMusicId": "_kdqbcuXl5A",
       "streams": 0,
       "peak": 94,
       "weeks": 43
