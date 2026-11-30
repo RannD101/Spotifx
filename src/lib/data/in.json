@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-11-29",
-  "lastUpdated": "2026-11-29T14:56:22.234Z",
+  "weekDate": "2026-11-30",
+  "lastUpdated": "2026-11-30T18:02:37.682Z",
   "tracks": [
     {
       "rank": 1,
@@ -373,7 +373,7 @@
       "title": "Tu Thodi Der Aur Thehar Ja (w/ Farhan Saeed, Kumaar)",
       "artist": "Shreya Ghoshal",
       "spotifyId": "2Rz2F6KoLH6TtbX4TZ2qcP",
-      "ytMusicId": "UhYYsdOgwKo",
+      "ytMusicId": "xuBwv7yyjR8",
       "streams": 0,
       "peak": 10,
       "weeks": 22
@@ -439,7 +439,7 @@
       "title": "Saiyaara (w/ Faheem Abdullah, Arslan Nizami, Irshad Kamil)",
       "artist": "Tanishk Bagchi",
       "spotifyId": "5SSZtFWdrmFV4MxtlRA13N",
-      "ytMusicId": "ULERXWGNizk",
+      "ytMusicId": "ReIxyMeMz0k",
       "streams": 0,
       "peak": 2,
       "weeks": 58
@@ -549,7 +549,7 @@
       "title": "Humsafar (From \"Badrinath Ki Dulhania\") (w/ Mansheel Gujral)",
       "artist": "Akhil Sachdeva",
       "spotifyId": "7aE1lfskJLMHQnzCCP1zsV",
-      "ytMusicId": "Aokj-w3COw0",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 34,
       "weeks": 149
@@ -736,7 +736,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "vW25e7ZlqVs",
+      "ytMusicId": "TKV9C7xa8CA",
       "streams": 0,
       "peak": 45,
       "weeks": 6
@@ -846,7 +846,7 @@
       "title": "Filam (w/ Jaiveer Thakur, Prodbysoundscape)",
       "artist": "Duryodhan Rana",
       "spotifyId": "6bCuGyX5h5f1gr5Ugdd1c2",
-      "ytMusicId": "a0qo3PTeT8c",
+      "ytMusicId": "-XyR6-4xjqg",
       "streams": 0,
       "peak": 73,
       "weeks": 6
@@ -1088,7 +1088,7 @@
       "title": "Veera Veera (From \"OM Chapter 1: Udhiram - The Blood Wood\") [Telugu] (w/ Ritesh G Rao, Kasarla Shyam)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "49lNkTFmQPV69oiogQgGlI",
-      "ytMusicId": "",
+      "ytMusicId": "ebrQN6zFBzU",
       "streams": 0,
       "peak": 99,
       "weeks": 3
@@ -1264,7 +1264,7 @@
       "title": "Teri Meri Kahaani (w/ Manoj Yadav, Arijit Singh)",
       "artist": "Palak Muchhal",
       "spotifyId": "0zQfcBB4obvYUrUNITmyyf",
-      "ytMusicId": "a4p8uEIlrmg",
+      "ytMusicId": "TiP72S9tf7o",
       "streams": 0,
       "peak": 50,
       "weeks": 30
@@ -1418,7 +1418,7 @@
       "title": "Channa Ve (w/ Akhil Sachdeva)",
       "artist": "Mansheel Gujral",
       "spotifyId": "2Z6HgNji9cNlFLNORw6wDQ",
-      "ytMusicId": "o747ebB-FDc",
+      "ytMusicId": "epm7tAtEvYA",
       "streams": 0,
       "peak": 33,
       "weeks": 120
@@ -1429,7 +1429,7 @@
       "title": "Tera Mera Rishta (w/ Mustafa Zahid)",
       "artist": "Pritam",
       "spotifyId": "23T4WcVkvuaAEOgXr848i1",
-      "ytMusicId": "kb_6Vz-k7Wc",
+      "ytMusicId": "XA_uBJjutgc",
       "streams": 0,
       "peak": 12,
       "weeks": 22
@@ -1440,7 +1440,7 @@
       "title": "Pal Pal Dil Ke Paas",
       "artist": "Kishore Kumar",
       "spotifyId": "6sF70gMVf9jg8QEogyVqBl",
-      "ytMusicId": "d0JpdfOLXI0",
+      "ytMusicId": "V0TejHIZLV8",
       "streams": 0,
       "peak": 50,
       "weeks": 73
@@ -1539,7 +1539,7 @@
       "title": "Lae Dooba (w/ Manoj Muntashir)",
       "artist": "Sunidhi Chauhan",
       "spotifyId": "4x4yd51V2SFlaZJXCuT05R",
-      "ytMusicId": "hQ_Gf0cVeg8",
+      "ytMusicId": "X_i-iIcz1d0",
       "streams": 0,
       "peak": 79,
       "weeks": 38
@@ -1550,7 +1550,7 @@
       "title": "Chann (From \"Udta Teer\") (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2oxJR1QaLRhLMDVZGhf2y2",
-      "ytMusicId": "wngB2lcdNas",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 120,
       "weeks": 4
@@ -1616,7 +1616,7 @@
       "title": "Piche Tere (w/ Dishant)",
       "artist": "Kunwarr",
       "spotifyId": "4ZWoJ4tRi74mHHnItB3k9h",
-      "ytMusicId": "_kdqbcuXl5A",
+      "ytMusicId": "sbvvWzE5-iI",
       "streams": 0,
       "peak": 94,
       "weeks": 43
@@ -1858,7 +1858,7 @@
       "title": "Kaho Na Kaho (w/ Amir Jamal)",
       "artist": "Anu Malik",
       "spotifyId": "3zH1P7gc5petyL0sYCF67K",
-      "ytMusicId": "u4TM5c-rN68",
+      "ytMusicId": "GPvCVzD70Zs",
       "streams": 0,
       "peak": 59,
       "weeks": 32
@@ -2122,7 +2122,7 @@
       "title": "Soch Na Sake (w/ Arijit Singh, Tulsi Kumar)",
       "artist": "Amaal Mallik",
       "spotifyId": "6mTvwBzWTGDOVeCNQEqtOE",
-      "ytMusicId": "lAsxLc9_45w",
+      "ytMusicId": "hp02FwlpQYU",
       "streams": 0,
       "peak": 46,
       "weeks": 175
