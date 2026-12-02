@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-11-30",
-  "lastUpdated": "2026-11-30T18:05:20.840Z",
+  "weekDate": "2026-12-02",
+  "lastUpdated": "2026-12-02T00:58:41.418Z",
   "tracks": [
     {
       "rank": 1,
@@ -329,7 +329,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "QXOAGaSFccg",
+      "ytMusicId": "lsjWtbzNSiE",
       "streams": 1014849,
       "peak": 5,
       "weeks": 61
@@ -626,7 +626,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "flA5ndOyZbI",
+      "ytMusicId": "s8jtfgvSCJ4",
       "streams": 788185,
       "peak": 13,
       "weeks": 39
@@ -890,7 +890,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "MaZ5UJWTw7A",
+      "ytMusicId": "aWkPBCF8rFU",
       "streams": 685249,
       "peak": 4,
       "weeks": 33
@@ -1000,7 +1000,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "eqQRPRcoIYo",
+      "ytMusicId": "lvzGnko1zQA",
       "streams": 643915,
       "peak": 91,
       "weeks": 1
@@ -1561,7 +1561,7 @@
       "title": "Merry Christmas (w/ Elton John)",
       "artist": "Ed Sheeran",
       "spotifyId": "0hz5PNF2wejwUKCMpesQWt",
-      "ytMusicId": "Ld-j7vEAOew",
+      "ytMusicId": "r3pHBB0jlaw",
       "streams": 541616,
       "peak": 13,
       "weeks": 26
