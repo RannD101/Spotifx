@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-02",
-  "lastUpdated": "2026-12-02T00:55:44.443Z",
+  "weekDate": "2026-12-03",
+  "lastUpdated": "2026-12-03T06:04:41.182Z",
   "tracks": [
     {
       "rank": 1,
@@ -615,7 +615,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "ORYcSJudHPM",
+      "ytMusicId": "F1jwjElaKKc",
       "streams": 0,
       "peak": 7,
       "weeks": 50
@@ -791,7 +791,7 @@
       "title": "Raabta (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "6FjbAnaPRPwiP3sciEYctO",
-      "ytMusicId": "aVPwXQgY2QI",
+      "ytMusicId": "_A31x5lu2kA",
       "streams": 0,
       "peak": 33,
       "weeks": 210
@@ -879,7 +879,7 @@
       "title": "80 Lakh (w/ Jaizeey, D Naveen, Shiva Choudhary)",
       "artist": "Kala Dighal",
       "spotifyId": "3jgrKsdy9QzYMNqLG72OCH",
-      "ytMusicId": "lT2oNlGVvMs",
+      "ytMusicId": "V21LZ95sbJU",
       "streams": 0,
       "peak": 74,
       "weeks": 11
@@ -1231,7 +1231,7 @@
       "title": "Majboor (w/ Zoha Waseem)",
       "artist": "Sheheryar Rehan",
       "spotifyId": "0lp3WWhjxFVUht81AQmWX8",
-      "ytMusicId": "OtWjS4I2ojU",
+      "ytMusicId": "6LBytBCJOQ0",
       "streams": 0,
       "peak": 3,
       "weeks": 33
@@ -1429,7 +1429,7 @@
       "title": "Tera Mera Rishta (w/ Mustafa Zahid)",
       "artist": "Pritam",
       "spotifyId": "23T4WcVkvuaAEOgXr848i1",
-      "ytMusicId": "XA_uBJjutgc",
+      "ytMusicId": "kb_6Vz-k7Wc",
       "streams": 0,
       "peak": 12,
       "weeks": 22
@@ -1495,7 +1495,7 @@
       "title": "Maahi (w/ Toshi Sabri)",
       "artist": "Shaarib Toshi",
       "spotifyId": "4bIQXffbALkCC0Xo6aTicP",
-      "ytMusicId": "jpfqIPHw8bU",
+      "ytMusicId": "KyBwn4yI0eE",
       "streams": 0,
       "peak": 54,
       "weeks": 80
@@ -1858,7 +1858,7 @@
       "title": "Kaho Na Kaho (w/ Amir Jamal)",
       "artist": "Anu Malik",
       "spotifyId": "3zH1P7gc5petyL0sYCF67K",
-      "ytMusicId": "GPvCVzD70Zs",
+      "ytMusicId": "u4TM5c-rN68",
       "streams": 0,
       "peak": 59,
       "weeks": 32

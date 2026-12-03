@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-02",
-  "lastUpdated": "2026-12-02T00:57:34.864Z",
+  "weekDate": "2026-12-03",
+  "lastUpdated": "2026-12-03T06:06:18.350Z",
   "tracks": [
     {
       "rank": 1,
@@ -219,7 +219,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lsjWtbzNSiE",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 4282329,
       "peak": 5,
       "weeks": 53
@@ -978,7 +978,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "lvzGnko1zQA",
+      "ytMusicId": "eqQRPRcoIYo",
       "streams": 2429129,
       "peak": 89,
       "weeks": 1
@@ -1484,7 +1484,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "s8jtfgvSCJ4",
+      "ytMusicId": "flA5ndOyZbI",
       "streams": 2144057,
       "peak": 32,
       "weeks": 29
@@ -1913,7 +1913,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-O9IkB8NTaE",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 2009752,
       "peak": 9,
       "weeks": 60

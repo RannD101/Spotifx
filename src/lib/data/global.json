@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-02",
-  "lastUpdated": "2026-12-02T00:52:13.639Z",
+  "weekDate": "2026-12-03",
+  "lastUpdated": "2026-12-03T06:01:36.515Z",
   "tracks": [
     {
       "rank": 1,
@@ -648,7 +648,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lsjWtbzNSiE",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 11085864,
       "peak": 6,
       "weeks": 47
@@ -736,7 +736,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "lvzGnko1zQA",
+      "ytMusicId": "eqQRPRcoIYo",
       "streams": 10789066,
       "peak": 67,
       "weeks": 1
@@ -1726,7 +1726,7 @@
       "title": "We Found Love (w/ Calvin Harris)",
       "artist": "Rihanna",
       "spotifyId": "1zv3WFUbZ5vPxFq9I2jAU1",
-      "ytMusicId": "flTobuZEyy0",
+      "ytMusicId": "n6N1_sxlBU8",
       "streams": 8284217,
       "peak": 59,
       "weeks": 159
