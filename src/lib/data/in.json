@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-03",
-  "lastUpdated": "2026-12-03T06:04:41.182Z",
+  "weekDate": "2026-12-04",
+  "lastUpdated": "2026-12-04T06:44:52.746Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "Vug4YLiIsaU",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 0,
       "peak": 1,
       "weeks": 10
@@ -43,7 +43,7 @@
       "title": "Barsaat (w/ Roni)",
       "artist": "Banjaare",
       "spotifyId": "0DpUQ3mpAGy3bYsEKVy6t5",
-      "ytMusicId": "dPu3tdsUSVM",
+      "ytMusicId": "-mHKbtwxPkQ",
       "streams": 0,
       "peak": 1,
       "weeks": 17
@@ -604,7 +604,7 @@
       "title": "Sheesha (w/ Swara Verma)",
       "artist": "Mitta Ror",
       "spotifyId": "412poAqbwD8OC0dYD1nBkV",
-      "ytMusicId": "WUV-_CpSRtA",
+      "ytMusicId": "tFKoFaLrpE4",
       "streams": 0,
       "peak": 2,
       "weeks": 45
@@ -615,7 +615,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "F1jwjElaKKc",
+      "ytMusicId": "sRDZYofnvqU",
       "streams": 0,
       "peak": 7,
       "weeks": 50
@@ -879,7 +879,7 @@
       "title": "80 Lakh (w/ Jaizeey, D Naveen, Shiva Choudhary)",
       "artist": "Kala Dighal",
       "spotifyId": "3jgrKsdy9QzYMNqLG72OCH",
-      "ytMusicId": "V21LZ95sbJU",
+      "ytMusicId": "lT2oNlGVvMs",
       "streams": 0,
       "peak": 74,
       "weeks": 11
@@ -934,7 +934,7 @@
       "title": "Alfaaz - Vocals (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "22O7lA56jLJee5p0XR8UNz",
-      "ytMusicId": "Vug4YLiIsaU",
+      "ytMusicId": "Uy2EiEyo6Lo",
       "streams": 0,
       "peak": 26,
       "weeks": 5
@@ -978,7 +978,7 @@
       "title": "Udi Udi (w/ Sarkar, Hruday)",
       "artist": "Aneesh",
       "spotifyId": "4ROldgaRDDAI2VP8rWkjat",
-      "ytMusicId": "e_sbDalACL0",
+      "ytMusicId": "_xr4Xijw9Pw",
       "streams": 0,
       "peak": 12,
       "weeks": 27
@@ -1044,7 +1044,7 @@
       "title": "Jeene Laga Hoon (w/ Shreya Ghoshal, Sachin-Jigar)",
       "artist": "Atif Aslam",
       "spotifyId": "3t3wsY5IdLVzB9WidegJSU",
-      "ytMusicId": "pEbGLfkCaUM",
+      "ytMusicId": "wKT3GyBz3tI",
       "streams": 0,
       "peak": 28,
       "weeks": 116
@@ -1088,7 +1088,7 @@
       "title": "Veera Veera (From \"OM Chapter 1: Udhiram - The Blood Wood\") [Telugu] (w/ Ritesh G Rao, Kasarla Shyam)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "49lNkTFmQPV69oiogQgGlI",
-      "ytMusicId": "ebrQN6zFBzU",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 99,
       "weeks": 3
@@ -1231,7 +1231,7 @@
       "title": "Majboor (w/ Zoha Waseem)",
       "artist": "Sheheryar Rehan",
       "spotifyId": "0lp3WWhjxFVUht81AQmWX8",
-      "ytMusicId": "6LBytBCJOQ0",
+      "ytMusicId": "OtWjS4I2ojU",
       "streams": 0,
       "peak": 3,
       "weeks": 33
@@ -1550,7 +1550,7 @@
       "title": "Chann (From \"Udta Teer\") (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2oxJR1QaLRhLMDVZGhf2y2",
-      "ytMusicId": "wngB2lcdNas",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 120,
       "weeks": 4

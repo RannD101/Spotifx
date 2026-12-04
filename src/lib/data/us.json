@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-03",
-  "lastUpdated": "2026-12-03T06:06:18.350Z",
+  "weekDate": "2026-12-04",
+  "lastUpdated": "2026-12-04T06:46:26.818Z",
   "tracks": [
     {
       "rank": 1,
@@ -219,7 +219,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "lnYSTnTMGQo",
       "streams": 4282329,
       "peak": 5,
       "weeks": 53
@@ -736,7 +736,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "PlCSu0-cRqM",
+      "ytMusicId": "gNctq-5Zx8I",
       "streams": 2652653,
       "peak": 15,
       "weeks": 51
@@ -813,7 +813,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "fzBm47g4Txs",
       "streams": 2551474,
       "peak": 13,
       "weeks": 10
@@ -901,7 +901,7 @@
       "title": "Flashing Lights (w/ Dwele)",
       "artist": "Kanye West",
       "spotifyId": "5TRPicyLGbAF2LGBFbHGvO",
-      "ytMusicId": "cxKs2b5lRsA",
+      "ytMusicId": "ZAz3rnLGthg",
       "streams": 2479147,
       "peak": 47,
       "weeks": 186
@@ -1374,7 +1374,7 @@
       "title": "Hold On, We're Going Home (w/ Majid Jordan)",
       "artist": "Drake",
       "spotifyId": "7nBFpFa8ZFMUqzwPmWaD6u",
-      "ytMusicId": "sbLqX7cUKoM",
+      "ytMusicId": "KnkDL9lkbX8",
       "streams": 2183222,
       "peak": 1,
       "weeks": 116
@@ -1418,7 +1418,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "0SzLeS9kNCc",
+      "ytMusicId": "m1a_GqJf02M",
       "streams": 2158936,
       "peak": 1,
       "weeks": 199
@@ -1451,7 +1451,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "zGz75FVo5lM",
+      "ytMusicId": "zvdF6ACsNbs",
       "streams": 2153961,
       "peak": 132,
       "weeks": 1
@@ -2133,7 +2133,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "oNwG28tZDsg",
+      "ytMusicId": "iPi9PSU589k",
       "streams": 1946261,
       "peak": 35,
       "weeks": 36
