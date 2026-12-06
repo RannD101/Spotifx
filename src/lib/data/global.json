@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-05",
-  "lastUpdated": "2026-12-05T15:01:08.682Z",
+  "weekDate": "2026-12-06",
+  "lastUpdated": "2026-12-06T15:00:23.217Z",
   "tracks": [
     {
       "rank": 1,
@@ -175,7 +175,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lnYSTnTMGQo",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 20229771,
       "peak": 6,
       "weeks": 48
@@ -571,7 +571,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "s8jtfgvSCJ4",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 13313406,
       "peak": 16,
       "weeks": 29
@@ -703,7 +703,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "Uy2EiEyo6Lo",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 12262175,
       "peak": 37,
       "weeks": 9
@@ -1044,7 +1044,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "lvzGnko1zQA",
+      "ytMusicId": "eqQRPRcoIYo",
       "streams": 10483762,
       "peak": 67,
       "weeks": 2
@@ -1165,7 +1165,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "m1a_GqJf02M",
+      "ytMusicId": "3-NM-fq7aq8",
       "streams": 9996248,
       "peak": 1,
       "weeks": 344
@@ -1396,7 +1396,7 @@
       "title": "Just the Way You Are",
       "artist": "Bruno Mars",
       "spotifyId": "7BqBn9nzAq8spo5e7cZ0dJ",
-      "ytMusicId": "GnUW4AF1LZo",
+      "ytMusicId": "wGUKBXpfU1o",
       "streams": 9207079,
       "peak": 34,
       "weeks": 210
@@ -1605,7 +1605,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-lUlSTNJE44",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 8743870,
       "peak": 19,
       "weeks": 55
@@ -1649,7 +1649,7 @@
       "title": "Payphone (w/ Wiz Khalifa)",
       "artist": "Maroon 5",
       "spotifyId": "1XGmzt0PVuFgQYYnV2It7A",
-      "ytMusicId": "9IWZhqKdazU",
+      "ytMusicId": "TgFbJ4HFIdU",
       "streams": 8702360,
       "peak": 61,
       "weeks": 132
@@ -1781,7 +1781,7 @@
       "title": "Merry Christmas (w/ Elton John)",
       "artist": "Ed Sheeran",
       "spotifyId": "0hz5PNF2wejwUKCMpesQWt",
-      "ytMusicId": "r3pHBB0jlaw",
+      "ytMusicId": "Ld-j7vEAOew",
       "streams": 8484185,
       "peak": 23,
       "weeks": 21
@@ -2001,7 +2001,7 @@
       "title": "Closer (w/ Halsey)",
       "artist": "The Chainsmokers",
       "spotifyId": "7BKLCZ1jbUBVqRi2FVlTVw",
-      "ytMusicId": "r7zTKRonHXM",
+      "ytMusicId": "",
       "streams": 8208736,
       "peak": 1,
       "weeks": 290
@@ -2023,7 +2023,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "hsWgprOJGaw",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 8139837,
       "peak": 25,
       "weeks": 8

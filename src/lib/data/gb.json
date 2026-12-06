@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-05",
-  "lastUpdated": "2026-12-05T15:06:42.384Z",
+  "weekDate": "2026-12-06",
+  "lastUpdated": "2026-12-06T15:05:51.534Z",
   "tracks": [
     {
       "rank": 1,
@@ -109,7 +109,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lnYSTnTMGQo",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 2169830,
       "peak": 5,
       "weeks": 62
@@ -285,7 +285,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "s8jtfgvSCJ4",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 1670571,
       "peak": 13,
       "weeks": 40
@@ -494,7 +494,7 @@
       "title": "Merry Christmas (w/ Elton John)",
       "artist": "Ed Sheeran",
       "spotifyId": "0hz5PNF2wejwUKCMpesQWt",
-      "ytMusicId": "r3pHBB0jlaw",
+      "ytMusicId": "Ld-j7vEAOew",
       "streams": 1046366,
       "peak": 13,
       "weeks": 27
@@ -934,7 +934,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "lvzGnko1zQA",
+      "ytMusicId": "eqQRPRcoIYo",
       "streams": 725023,
       "peak": 85,
       "weeks": 2
@@ -1077,7 +1077,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "hsWgprOJGaw",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 676549,
       "peak": 26,
       "weeks": 8
@@ -1154,7 +1154,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-lUlSTNJE44",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 653183,
       "peak": 20,
       "weeks": 56
@@ -1539,7 +1539,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "zGz75FVo5lM",
+      "ytMusicId": "zvdF6ACsNbs",
       "streams": 595818,
       "peak": 140,
       "weeks": 1
@@ -2045,7 +2045,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "m1a_GqJf02M",
+      "ytMusicId": "3-NM-fq7aq8",
       "streams": 532111,
       "peak": 1,
       "weeks": 416
