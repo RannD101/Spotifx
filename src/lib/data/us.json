@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-06",
-  "lastUpdated": "2026-12-06T15:04:58.951Z",
+  "weekDate": "2026-12-07",
+  "lastUpdated": "2026-12-07T18:08:22.851Z",
   "tracks": [
     {
       "rank": 1,
@@ -130,7 +130,7 @@
       "change": "+16",
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
-      "spotifyId": "4cqLCCMzG6GQ9Bch2PBzFp",
+      "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
       "ytMusicId": "Kwes1ERckHs",
       "streams": 6600244,
       "peak": 12,
@@ -252,7 +252,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "gNctq-5Zx8I",
+      "ytMusicId": "PlCSu0-cRqM",
       "streams": 4806566,
       "peak": 15,
       "weeks": 52
@@ -307,7 +307,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "zIWGxW15USM",
       "streams": 4622751,
       "peak": 13,
       "weeks": 11
@@ -439,7 +439,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "zvdF6ACsNbs",
+      "ytMusicId": "zGz75FVo5lM",
       "streams": 4056486,
       "peak": 40,
       "weeks": 2
@@ -472,7 +472,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "8gWHlHWIaRQ",
+      "ytMusicId": "s8jtfgvSCJ4",
       "streams": 3910786,
       "peak": 32,
       "weeks": 30
@@ -516,7 +516,7 @@
       "title": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Travis Scott",
       "spotifyId": "30YpKShBDGUAGfUx2BfVIb",
-      "ytMusicId": "FTQVONPGlus",
+      "ytMusicId": "xxRohqVRCvU",
       "streams": 3764474,
       "peak": 47,
       "weeks": 1
@@ -549,7 +549,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "U6kRYKvWF1E",
+      "ytMusicId": "iPi9PSU589k",
       "streams": 3674826,
       "peak": 35,
       "weeks": 37
@@ -1396,7 +1396,7 @@
       "title": "(There's No Place Like) Home for the Holidays - 1959 Version",
       "artist": "Perry Como",
       "spotifyId": "0hvN2v6fAcB6xWyW7UaooA",
-      "ytMusicId": "Qt5mbHEYk0k",
+      "ytMusicId": "Ha4qcLzD2jU",
       "streams": 2277731,
       "peak": 56,
       "weeks": 23
@@ -1539,7 +1539,7 @@
       "title": "Linger - Remastered 2026",
       "artist": "The Cranberries",
       "spotifyId": "1WYrTfvKjQYaYfVziGG1ET",
-      "ytMusicId": "2JqRN_R1vt0",
+      "ytMusicId": "PXDlU0YDQ6U",
       "streams": 2185810,
       "peak": 34,
       "weeks": 15
@@ -1638,7 +1638,7 @@
       "title": "Flashing Lights (w/ Dwele)",
       "artist": "Kanye West",
       "spotifyId": "5TRPicyLGbAF2LGBFbHGvO",
-      "ytMusicId": "ZAz3rnLGthg",
+      "ytMusicId": "cxKs2b5lRsA",
       "streams": 2151394,
       "peak": 47,
       "weeks": 187
@@ -1649,7 +1649,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "eqQRPRcoIYo",
+      "ytMusicId": "lvzGnko1zQA",
       "streams": 2144335,
       "peak": 89,
       "weeks": 2
@@ -2089,7 +2089,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "3-NM-fq7aq8",
+      "ytMusicId": "0SzLeS9kNCc",
       "streams": 1989312,
       "peak": 1,
       "weeks": 200
