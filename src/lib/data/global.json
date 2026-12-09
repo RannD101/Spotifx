@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-08",
-  "lastUpdated": "2026-12-08T17:32:32.162Z",
+  "weekDate": "2026-12-09",
+  "lastUpdated": "2026-12-09T19:49:36.927Z",
   "tracks": [
     {
       "rank": 1,
@@ -175,7 +175,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "lnYSTnTMGQo",
       "streams": 20229771,
       "peak": 6,
       "weeks": 48
@@ -571,7 +571,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "3dCH0-OEAME",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 13313406,
       "peak": 16,
       "weeks": 29
@@ -680,7 +680,7 @@
       "change": "-21",
       "title": "Pós - Ao Vivo",
       "artist": "Felipe e Rodrigo",
-      "spotifyId": "1uDn0nbzeGPVw97jp7SvzR",
+      "spotifyId": "2XCT6boK7AFba6av4NOIj7",
       "ytMusicId": "sRzNqH_IEv4",
       "streams": 12491293,
       "peak": 12,
@@ -703,7 +703,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "Uy2EiEyo6Lo",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 12262175,
       "peak": 37,
       "weeks": 9
@@ -791,7 +791,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "3_g2un5M350",
+      "ytMusicId": "x6ZJ6qHIv4M",
       "streams": 11395996,
       "peak": 1,
       "weeks": 336
@@ -1165,7 +1165,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "3-NM-fq7aq8",
+      "ytMusicId": "hApi7GATm0A",
       "streams": 9996248,
       "peak": 1,
       "weeks": 344
@@ -1231,7 +1231,7 @@
       "title": "COQUETA (w/ Grupo Frontera)",
       "artist": "Fuerza Regida",
       "spotifyId": "1PREzVLuDT6PSE9sej4wnV",
-      "ytMusicId": "fPczdTA1xU0",
+      "ytMusicId": "JuJOl8-3fyM",
       "streams": 9730498,
       "peak": 88,
       "weeks": 82
@@ -1550,7 +1550,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "5LUfDEATQHM",
+      "ytMusicId": "xfGuCm74xAI",
       "streams": 8811073,
       "peak": 26,
       "weeks": 14
@@ -1594,7 +1594,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "PlCSu0-cRqM",
+      "ytMusicId": "_J_Ou4xjtXg",
       "streams": 8744773,
       "peak": 27,
       "weeks": 30
@@ -1605,7 +1605,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "yU5_0hMylo4",
+      "ytMusicId": "-O9IkB8NTaE",
       "streams": 8743870,
       "peak": 19,
       "weeks": 55
@@ -1649,7 +1649,7 @@
       "title": "Payphone (w/ Wiz Khalifa)",
       "artist": "Maroon 5",
       "spotifyId": "1XGmzt0PVuFgQYYnV2It7A",
-      "ytMusicId": "3ssXSY7f3s4",
+      "ytMusicId": "TgFbJ4HFIdU",
       "streams": 8702360,
       "peak": 61,
       "weeks": 132
@@ -1748,7 +1748,7 @@
       "title": "My Moon My Man",
       "artist": "Feist",
       "spotifyId": "4fQVQKIiidREPI0MhFEuDn",
-      "ytMusicId": "aEDHNi0ZKeQ",
+      "ytMusicId": "hZ0hFKL7eoQ",
       "streams": 8512467,
       "peak": 80,
       "weeks": 3
@@ -1891,7 +1891,7 @@
       "title": "We Found Love (w/ Calvin Harris)",
       "artist": "Rihanna",
       "spotifyId": "1zv3WFUbZ5vPxFq9I2jAU1",
-      "ytMusicId": "n6N1_sxlBU8",
+      "ytMusicId": "flTobuZEyy0",
       "streams": 8338371,
       "peak": 59,
       "weeks": 160
@@ -1990,7 +1990,7 @@
       "title": "Somewhere Only We Know",
       "artist": "Keane",
       "spotifyId": "0ll8uFnc0nANY35E0Lfxvg",
-      "ytMusicId": "EhG7f1sK49o",
+      "ytMusicId": "Q5RF4aWr16o",
       "streams": 8231903,
       "peak": 71,
       "weeks": 210
@@ -2023,7 +2023,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "rbaoKL1Ei0c",
       "streams": 8139837,
       "peak": 25,
       "weeks": 8

@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-08",
-  "lastUpdated": "2026-12-08T17:35:37.178Z",
+  "weekDate": "2026-12-09",
+  "lastUpdated": "2026-12-09T19:52:54.528Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "Uy2EiEyo6Lo",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 0,
       "peak": 1,
       "weeks": 11
@@ -54,7 +54,7 @@
       "title": "Barsaat (w/ Roni)",
       "artist": "Banjaare",
       "spotifyId": "0DpUQ3mpAGy3bYsEKVy6t5",
-      "ytMusicId": "LC9ewoBphRA",
+      "ytMusicId": "G7M-8i0hIB8",
       "streams": 0,
       "peak": 1,
       "weeks": 18
@@ -131,7 +131,7 @@
       "title": "Gehra Hua (w/ Arijit Singh, Irshad Kamil, Armaan Khan)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "5MCbGWnNLLjoHpbDO3BOgi",
-      "ytMusicId": "i1o1p_DD6TU",
+      "ytMusicId": "1kcCk4YRJdo",
       "streams": 0,
       "peak": 1,
       "weeks": 51
@@ -208,7 +208,7 @@
       "title": "Aarzu (w/ Khan, Madhurxo)",
       "artist": "Noor",
       "spotifyId": "0wHYuCTWPntEgWiUVED4wB",
-      "ytMusicId": "9lvaV_DklFI",
+      "ytMusicId": "1gcG6j_RD1k",
       "streams": 0,
       "peak": 17,
       "weeks": 32
@@ -725,7 +725,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "w2z-p0p41BM",
+      "ytMusicId": "kjJ93WGYyU0",
       "streams": 0,
       "peak": 7,
       "weeks": 51
@@ -824,7 +824,7 @@
       "title": "Humsafar (From \"Badrinath Ki Dulhania\") (w/ Mansheel Gujral)",
       "artist": "Akhil Sachdeva",
       "spotifyId": "7aE1lfskJLMHQnzCCP1zsV",
-      "ytMusicId": "",
+      "ytMusicId": "Aokj-w3COw0",
       "streams": 0,
       "peak": 34,
       "weeks": 150
@@ -967,7 +967,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "TKV9C7xa8CA",
+      "ytMusicId": "m4xMTll2QSA",
       "streams": 0,
       "peak": 45,
       "weeks": 7
@@ -978,7 +978,7 @@
       "title": "Vaaroon (w/ Romy, Ginny Diwan)",
       "artist": "Anand Bhaskar",
       "spotifyId": "4sgYmcu4FKb1ZC6qBlxMiw",
-      "ytMusicId": "aiR3MSxIww0",
+      "ytMusicId": "pMnCDFzDJZ0",
       "streams": 0,
       "peak": 44,
       "weeks": 74
@@ -1099,7 +1099,7 @@
       "title": "Raabta (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "6FjbAnaPRPwiP3sciEYctO",
-      "ytMusicId": "_A31x5lu2kA",
+      "ytMusicId": "aVPwXQgY2QI",
       "streams": 0,
       "peak": 33,
       "weeks": 211
@@ -1121,7 +1121,7 @@
       "title": "Udi Udi (w/ Sarkar, Hruday)",
       "artist": "Aneesh",
       "spotifyId": "4ROldgaRDDAI2VP8rWkjat",
-      "ytMusicId": "3tFlWHAKC5o",
+      "ytMusicId": "SBOwcGnwuKM",
       "streams": 0,
       "peak": 12,
       "weeks": 28
@@ -1132,7 +1132,7 @@
       "title": "Teri Meri Kahaani (w/ Manoj Yadav, Arijit Singh)",
       "artist": "Palak Muchhal",
       "spotifyId": "0zQfcBB4obvYUrUNITmyyf",
-      "ytMusicId": "FeukiDxxP8U",
+      "ytMusicId": "TiP72S9tf7o",
       "streams": 0,
       "peak": 50,
       "weeks": 31
@@ -1154,7 +1154,7 @@
       "title": "Raanjhan (From \"Do Patti\") (w/ Parampara Tandon, Kausar Munir)",
       "artist": "Sachet-Parampara",
       "spotifyId": "4vHRQnzGcKEtqsLH70tAms",
-      "ytMusicId": "",
+      "ytMusicId": "7Iqe_yCYwvM",
       "streams": 0,
       "peak": 1,
       "weeks": 111
@@ -1308,7 +1308,7 @@
       "title": "Maahi (w/ Toshi Sabri)",
       "artist": "Shaarib Toshi",
       "spotifyId": "4bIQXffbALkCC0Xo6aTicP",
-      "ytMusicId": "KyBwn4yI0eE",
+      "ytMusicId": "L0FzCiuTVEw",
       "streams": 0,
       "peak": 54,
       "weeks": 81
@@ -1330,7 +1330,7 @@
       "title": "Deewane (w/ Bir)",
       "artist": "Navaan Sandhu",
       "spotifyId": "0S4PcH3EYQYIeLs6nLOpF1",
-      "ytMusicId": "qhTH6BxwEFk",
+      "ytMusicId": "P1aXddE0Xuw",
       "streams": 0,
       "peak": 77,
       "weeks": 40
@@ -1385,7 +1385,7 @@
       "title": "Veera Veera (From \"OM Chapter 1: Udhiram - The Blood Wood\") [Telugu] (w/ Ritesh G Rao, Kasarla Shyam)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "49lNkTFmQPV69oiogQgGlI",
-      "ytMusicId": "",
+      "ytMusicId": "ebrQN6zFBzU",
       "streams": 0,
       "peak": 99,
       "weeks": 4
@@ -1418,7 +1418,7 @@
       "title": "Tum Se Tum Tak",
       "artist": "Niyam",
       "spotifyId": "4uAQEXmgvtEDKQgeyYrlUd",
-      "ytMusicId": "kX_QK6T5_4E",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 129,
       "weeks": 4
@@ -1550,7 +1550,7 @@
       "title": "Sunn Raha Hai (Male Version)",
       "artist": "Ankit Tiwari",
       "spotifyId": "5PvwPy5eRO8BPwpRzCHK3D",
-      "ytMusicId": "lOBmToX9gr8",
+      "ytMusicId": "B2MXMvxHJCE",
       "streams": 0,
       "peak": 105,
       "weeks": 56
@@ -1616,7 +1616,7 @@
       "title": "Chann (From \"Udta Teer\") (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2oxJR1QaLRhLMDVZGhf2y2",
-      "ytMusicId": "",
+      "ytMusicId": "wngB2lcdNas",
       "streams": 0,
       "peak": 120,
       "weeks": 5
@@ -1671,7 +1671,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "3_g2un5M350",
+      "ytMusicId": "x6ZJ6qHIv4M",
       "streams": 0,
       "peak": 12,
       "weeks": 279
@@ -1825,7 +1825,7 @@
       "title": "Lae Dooba (w/ Manoj Muntashir)",
       "artist": "Sunidhi Chauhan",
       "spotifyId": "4x4yd51V2SFlaZJXCuT05R",
-      "ytMusicId": "X_i-iIcz1d0",
+      "ytMusicId": "hQ_Gf0cVeg8",
       "streams": 0,
       "peak": 79,
       "weeks": 39
@@ -1836,7 +1836,7 @@
       "title": "RADE RAPATE (w/ Starboibeatz)",
       "artist": "YUNG DSA",
       "spotifyId": "7CE7aGWKmQ1oqATMZkDsFf",
-      "ytMusicId": "Ywo7-Gc2BiM",
+      "ytMusicId": "JReUNtxzo-k",
       "streams": 0,
       "peak": 167,
       "weeks": 2
