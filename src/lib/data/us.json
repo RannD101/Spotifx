@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-09",
-  "lastUpdated": "2026-12-09T19:54:32.776Z",
+  "weekDate": "2026-12-10",
+  "lastUpdated": "2026-12-10T21:50:30.198Z",
   "tracks": [
     {
       "rank": 1,
@@ -76,7 +76,7 @@
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
       "spotifyId": "3nAp4IvdMPPWEH9uuXFFV5",
-      "ytMusicId": "thqw3zeTMII",
+      "ytMusicId": "IuaW6w3Mh4c",
       "streams": 7260027,
       "peak": 7,
       "weeks": 53
@@ -87,7 +87,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lnYSTnTMGQo",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 7252367,
       "peak": 5,
       "weeks": 54
@@ -131,7 +131,7 @@
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
-      "ytMusicId": "Kwes1ERckHs",
+      "ytMusicId": "1Jp3XIqTR2w",
       "streams": 6600244,
       "peak": 12,
       "weeks": 11
@@ -164,7 +164,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 5844957,
       "peak": 7,
       "weeks": 84
@@ -252,7 +252,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "_J_Ou4xjtXg",
+      "ytMusicId": "hO_PsgTMmRw",
       "streams": 4806566,
       "peak": 15,
       "weeks": 52
@@ -307,7 +307,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "rbaoKL1Ei0c",
+      "ytMusicId": "VvNmWglkkUs",
       "streams": 4622751,
       "peak": 13,
       "weeks": 11
@@ -340,7 +340,7 @@
       "title": "Deck The Hall - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "0gEB9vrVVCyXInp9BTY5Bf",
-      "ytMusicId": "ZbpNOjv5WSs",
+      "ytMusicId": "VDca6wJ26zU",
       "streams": 4435895,
       "peak": 31,
       "weeks": 2
@@ -439,7 +439,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "QFx3MWkn3Zo",
+      "ytMusicId": "zGz75FVo5lM",
       "streams": 4056486,
       "peak": 40,
       "weeks": 2
@@ -571,7 +571,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-O9IkB8NTaE",
+      "ytMusicId": "7GetlwJpR7U",
       "streams": 3558502,
       "peak": 9,
       "weeks": 61
@@ -1121,7 +1121,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "uu9GBfMP9cw",
+      "ytMusicId": "mAkJFqi5ssg",
       "streams": 2541803,
       "peak": 102,
       "weeks": 1
@@ -1308,7 +1308,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 2335398,
       "peak": 35,
       "weeks": 36
@@ -1385,7 +1385,7 @@
       "title": "My Moon My Man",
       "artist": "Feist",
       "spotifyId": "4fQVQKIiidREPI0MhFEuDn",
-      "ytMusicId": "hZ0hFKL7eoQ",
+      "ytMusicId": "yKqDfxIvIrw",
       "streams": 2283028,
       "peak": 50,
       "weeks": 3
@@ -1462,7 +1462,7 @@
       "title": "Run Away With Me",
       "artist": "Carly Rae Jepsen",
       "spotifyId": "5e0vgBWfwToyphURwynSXa",
-      "ytMusicId": "N7aq7xxvm78",
+      "ytMusicId": "kXTLR1sYUIo",
       "streams": 2247260,
       "peak": 102,
       "weeks": 11
@@ -1649,7 +1649,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "eqQRPRcoIYo",
+      "ytMusicId": "lvzGnko1zQA",
       "streams": 2144335,
       "peak": 89,
       "weeks": 2
@@ -1968,7 +1968,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 2034203,
       "peak": 64,
       "weeks": 18
@@ -2089,7 +2089,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "hApi7GATm0A",
+      "ytMusicId": "_iVdMOHp0OU",
       "streams": 1989312,
       "peak": 1,
       "weeks": 200
@@ -2111,7 +2111,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "ZnTmn_bp4D8",
+      "ytMusicId": "JaN6SOMQA70",
       "streams": 1988590,
       "peak": 192,
       "weeks": 1

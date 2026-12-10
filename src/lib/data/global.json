@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-09",
-  "lastUpdated": "2026-12-09T19:49:36.927Z",
+  "weekDate": "2026-12-10",
+  "lastUpdated": "2026-12-10T21:45:40.196Z",
   "tracks": [
     {
       "rank": 1,
@@ -120,7 +120,7 @@
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
       "spotifyId": "3nAp4IvdMPPWEH9uuXFFV5",
-      "ytMusicId": "thqw3zeTMII",
+      "ytMusicId": "IuaW6w3Mh4c",
       "streams": 23533375,
       "peak": 7,
       "weeks": 50
@@ -175,7 +175,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lnYSTnTMGQo",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 20229771,
       "peak": 6,
       "weeks": 48
@@ -186,7 +186,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 19964433,
       "peak": 6,
       "weeks": 75
@@ -274,7 +274,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 16891870,
       "peak": 4,
       "weeks": 37
@@ -582,7 +582,7 @@
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
-      "ytMusicId": "Kwes1ERckHs",
+      "ytMusicId": "1Jp3XIqTR2w",
       "streams": 13262260,
       "peak": 53,
       "weeks": 6
@@ -703,7 +703,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "j7jBkFHHj1A",
+      "ytMusicId": "3ezYGFjmjz0",
       "streams": 12262175,
       "peak": 37,
       "weeks": 9
@@ -791,7 +791,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "x6ZJ6qHIv4M",
+      "ytMusicId": "3_g2un5M350",
       "streams": 11395996,
       "peak": 1,
       "weeks": 336
@@ -1044,7 +1044,7 @@
       "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI)",
       "artist": "Dua Lipa",
       "spotifyId": "7koaKeYj2Xkw1vItkRUlX4",
-      "ytMusicId": "eqQRPRcoIYo",
+      "ytMusicId": "lvzGnko1zQA",
       "streams": 10483762,
       "peak": 67,
       "weeks": 2
@@ -1165,7 +1165,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "hApi7GATm0A",
+      "ytMusicId": "_iVdMOHp0OU",
       "streams": 9996248,
       "peak": 1,
       "weeks": 344
@@ -1198,7 +1198,7 @@
       "title": "Deck The Hall - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "0gEB9vrVVCyXInp9BTY5Bf",
-      "ytMusicId": "ZbpNOjv5WSs",
+      "ytMusicId": "VDca6wJ26zU",
       "streams": 9864089,
       "peak": 109,
       "weeks": 1
@@ -1231,7 +1231,7 @@
       "title": "COQUETA (w/ Grupo Frontera)",
       "artist": "Fuerza Regida",
       "spotifyId": "1PREzVLuDT6PSE9sej4wnV",
-      "ytMusicId": "JuJOl8-3fyM",
+      "ytMusicId": "4g-nBDy8Cbo",
       "streams": 9730498,
       "peak": 88,
       "weeks": 82
@@ -1264,7 +1264,7 @@
       "title": "In the End",
       "artist": "Linkin Park",
       "spotifyId": "60a0Rd6pjrkxjPbaKzXjfq",
-      "ytMusicId": "BLZWkjBXfN8",
+      "ytMusicId": "Un8Uv1psMOI",
       "streams": 9534118,
       "peak": 22,
       "weeks": 172
@@ -1594,7 +1594,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "_J_Ou4xjtXg",
+      "ytMusicId": "hO_PsgTMmRw",
       "streams": 8744773,
       "peak": 27,
       "weeks": 30
@@ -1605,7 +1605,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-O9IkB8NTaE",
+      "ytMusicId": "7GetlwJpR7U",
       "streams": 8743870,
       "peak": 19,
       "weeks": 55
@@ -1649,7 +1649,7 @@
       "title": "Payphone (w/ Wiz Khalifa)",
       "artist": "Maroon 5",
       "spotifyId": "1XGmzt0PVuFgQYYnV2It7A",
-      "ytMusicId": "TgFbJ4HFIdU",
+      "ytMusicId": "DF94DPz47_k",
       "streams": 8702360,
       "peak": 61,
       "weeks": 132
@@ -1748,7 +1748,7 @@
       "title": "My Moon My Man",
       "artist": "Feist",
       "spotifyId": "4fQVQKIiidREPI0MhFEuDn",
-      "ytMusicId": "hZ0hFKL7eoQ",
+      "ytMusicId": "yKqDfxIvIrw",
       "streams": 8512467,
       "peak": 80,
       "weeks": 3
@@ -1770,7 +1770,7 @@
       "title": "Zombie - 2025 Remastered",
       "artist": "The Cranberries",
       "spotifyId": "3gjHnylel3PTRpjS44ocqr",
-      "ytMusicId": "yGxHDmHoqXc",
+      "ytMusicId": "l4J3XZpMqmI",
       "streams": 8490262,
       "peak": 73,
       "weeks": 13
@@ -1825,7 +1825,7 @@
       "title": "Run Away With Me",
       "artist": "Carly Rae Jepsen",
       "spotifyId": "5e0vgBWfwToyphURwynSXa",
-      "ytMusicId": "N7aq7xxvm78",
+      "ytMusicId": "kXTLR1sYUIo",
       "streams": 8438447,
       "peak": 105,
       "weeks": 13
@@ -1891,7 +1891,7 @@
       "title": "We Found Love (w/ Calvin Harris)",
       "artist": "Rihanna",
       "spotifyId": "1zv3WFUbZ5vPxFq9I2jAU1",
-      "ytMusicId": "flTobuZEyy0",
+      "ytMusicId": "n6N1_sxlBU8",
       "streams": 8338371,
       "peak": 59,
       "weeks": 160
@@ -2023,7 +2023,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "rbaoKL1Ei0c",
+      "ytMusicId": "VvNmWglkkUs",
       "streams": 8139837,
       "peak": 25,
       "weeks": 8
