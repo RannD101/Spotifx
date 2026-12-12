@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-11",
-  "lastUpdated": "2026-12-11T22:49:04.608Z",
+  "weekDate": "2026-12-12",
+  "lastUpdated": "2026-12-12T21:28:20.458Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "j7jBkFHHj1A",
+      "ytMusicId": "bWvyCZIS5Xk",
       "streams": 0,
       "peak": 1,
       "weeks": 12
@@ -54,7 +54,7 @@
       "title": "Barsaat (w/ Roni)",
       "artist": "Banjaare",
       "spotifyId": "0DpUQ3mpAGy3bYsEKVy6t5",
-      "ytMusicId": "T2yYWCjHyh8",
+      "ytMusicId": "H1Sez-mj9LU",
       "streams": 0,
       "peak": 1,
       "weeks": 19
@@ -230,7 +230,7 @@
       "title": "Aarzu (w/ Khan, Madhurxo)",
       "artist": "Noor",
       "spotifyId": "0wHYuCTWPntEgWiUVED4wB",
-      "ytMusicId": "9lvaV_DklFI",
+      "ytMusicId": "9xdDJWT7uao",
       "streams": 0,
       "peak": 17,
       "weeks": 33
@@ -593,7 +593,7 @@
       "title": "Humsafar (From \"Badrinath Ki Dulhania\") (w/ Mansheel Gujral)",
       "artist": "Akhil Sachdeva",
       "spotifyId": "7aE1lfskJLMHQnzCCP1zsV",
-      "ytMusicId": "",
+      "ytMusicId": "Aokj-w3COw0",
       "streams": 0,
       "peak": 34,
       "weeks": 151
@@ -681,7 +681,7 @@
       "title": "Tu Mil Jaaye (From \"KING\") (w/ Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2g20aO38HBLIpg6NbCrjE3",
-      "ytMusicId": "p1cJ1jef60o",
+      "ytMusicId": "BmtoiDHZr28",
       "streams": 0,
       "peak": 40,
       "weeks": 5
@@ -769,7 +769,7 @@
       "title": "Filam (w/ Jaiveer Thakur, Prodbysoundscape)",
       "artist": "Duryodhan Rana",
       "spotifyId": "6bCuGyX5h5f1gr5Ugdd1c2",
-      "ytMusicId": "-XyR6-4xjqg",
+      "ytMusicId": "_IOw53dssOA",
       "streams": 0,
       "peak": 70,
       "weeks": 8
@@ -824,7 +824,7 @@
       "title": "Raabta (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "6FjbAnaPRPwiP3sciEYctO",
-      "ytMusicId": "_A31x5lu2kA",
+      "ytMusicId": "aVPwXQgY2QI",
       "streams": 0,
       "peak": 33,
       "weeks": 212
@@ -835,7 +835,7 @@
       "title": "Sheesha (w/ Swara Verma)",
       "artist": "Mitta Ror",
       "spotifyId": "412poAqbwD8OC0dYD1nBkV",
-      "ytMusicId": "dPu3tdsUSVM",
+      "ytMusicId": "tFKoFaLrpE4",
       "streams": 0,
       "peak": 2,
       "weeks": 47
@@ -923,7 +923,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "2o4nzIcFqWo",
+      "ytMusicId": "NGuOavBmdn8",
       "streams": 0,
       "peak": 7,
       "weeks": 52
@@ -978,7 +978,7 @@
       "title": "Jeene Laga Hoon (w/ Shreya Ghoshal, Sachin-Jigar)",
       "artist": "Atif Aslam",
       "spotifyId": "3t3wsY5IdLVzB9WidegJSU",
-      "ytMusicId": "j2m2HFLVXgQ",
+      "ytMusicId": "H9UhPph--78",
       "streams": 0,
       "peak": 28,
       "weeks": 118
@@ -1209,7 +1209,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "m4xMTll2QSA",
+      "ytMusicId": "vW25e7ZlqVs",
       "streams": 0,
       "peak": 45,
       "weeks": 8
@@ -1253,7 +1253,7 @@
       "title": "Raanjhan (From \"Do Patti\") (w/ Parampara Tandon, Kausar Munir)",
       "artist": "Sachet-Parampara",
       "spotifyId": "4vHRQnzGcKEtqsLH70tAms",
-      "ytMusicId": "",
+      "ytMusicId": "7Iqe_yCYwvM",
       "streams": 0,
       "peak": 1,
       "weeks": 112
@@ -1275,7 +1275,7 @@
       "title": "Maahi (w/ Toshi Sabri)",
       "artist": "Shaarib Toshi",
       "spotifyId": "4bIQXffbALkCC0Xo6aTicP",
-      "ytMusicId": "L0FzCiuTVEw",
+      "ytMusicId": "KyBwn4yI0eE",
       "streams": 0,
       "peak": 54,
       "weeks": 82
@@ -1462,7 +1462,7 @@
       "title": "Daddy Cool - KING Version (From \"KING\") (w/ Boney M., Arijit Singh, Shilpa Rao, Kumaar)",
       "artist": "Sachin-Jigar",
       "spotifyId": "5sKxTjr1XdLH3CoJHflVC5",
-      "ytMusicId": "MwxcOFnnc78",
+      "ytMusicId": "OYp8KCcD-nM",
       "streams": 0,
       "peak": 133,
       "weeks": 1
@@ -1484,7 +1484,7 @@
       "title": "Alfaaz - Vocals (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "22O7lA56jLJee5p0XR8UNz",
-      "ytMusicId": "bWvyCZIS5Xk",
+      "ytMusicId": "ItfyK4y0TQo",
       "streams": 0,
       "peak": 26,
       "weeks": 7
@@ -1583,7 +1583,7 @@
       "title": "Lae Dooba (w/ Manoj Muntashir)",
       "artist": "Sunidhi Chauhan",
       "spotifyId": "4x4yd51V2SFlaZJXCuT05R",
-      "ytMusicId": "X_i-iIcz1d0",
+      "ytMusicId": "hQ_Gf0cVeg8",
       "streams": 0,
       "peak": 79,
       "weeks": 40
@@ -1814,7 +1814,7 @@
       "title": "Chann (From \"Udta Teer\") (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2oxJR1QaLRhLMDVZGhf2y2",
-      "ytMusicId": "",
+      "ytMusicId": "wngB2lcdNas",
       "streams": 0,
       "peak": 120,
       "weeks": 6
@@ -1847,7 +1847,7 @@
       "title": "RADE RAPATE (w/ Starboibeatz)",
       "artist": "YUNG DSA",
       "spotifyId": "7CE7aGWKmQ1oqATMZkDsFf",
-      "ytMusicId": "JReUNtxzo-k",
+      "ytMusicId": "9S6LCvASkLQ",
       "streams": 0,
       "peak": 167,
       "weeks": 3
@@ -1869,7 +1869,7 @@
       "title": "Hawayein (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "0l6g8Z8mqGbGXFOjigYetD",
-      "ytMusicId": "ii9KLQoV78I",
+      "ytMusicId": "8bpvsIxGsO4",
       "streams": 0,
       "peak": 51,
       "weeks": 252
@@ -1946,7 +1946,7 @@
       "title": "Zara Sa (w/ KK)",
       "artist": "Pritam",
       "spotifyId": "18YHbIhrleUkKKj2DvEp79",
-      "ytMusicId": "zv-tbc4F818",
+      "ytMusicId": "Chp2DAqpKqU",
       "streams": 0,
       "peak": 33,
       "weeks": 194
@@ -2166,7 +2166,7 @@
       "title": "Fakira (w/ Sanam Puri, Neeti Mohan)",
       "artist": "Vishal-Shekhar",
       "spotifyId": "6zfKeRGBzsk6EnJnpoDd6I",
-      "ytMusicId": "UdyT0PIfGFQ",
+      "ytMusicId": "tbrcMC1k1i8",
       "streams": 0,
       "peak": 76,
       "weeks": 25
