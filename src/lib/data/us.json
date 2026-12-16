@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-15",
-  "lastUpdated": "2026-12-15T00:09:51.007Z",
+  "weekDate": "2026-12-16",
+  "lastUpdated": "2026-12-16T01:54:55.912Z",
   "tracks": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "RNfL8JSw-1A",
+      "ytMusicId": "Qe1Bj7qIang",
       "streams": 11591063,
       "peak": 2,
       "weeks": 80
@@ -120,7 +120,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "lnYSTnTMGQo",
       "streams": 8460402,
       "peak": 5,
       "weeks": 55
@@ -186,7 +186,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 6413151,
       "peak": 7,
       "weeks": 85
@@ -197,7 +197,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "8ypzDOWf-kU",
+      "ytMusicId": "gNctq-5Zx8I",
       "streams": 6127433,
       "peak": 15,
       "weeks": 53
@@ -263,7 +263,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "mRbMtXj-cvY",
       "streams": 5428305,
       "peak": 13,
       "weeks": 12
@@ -329,7 +329,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "5LUfDEATQHM",
+      "ytMusicId": "xfGuCm74xAI",
       "streams": 5264160,
       "peak": 17,
       "weeks": 28
@@ -351,7 +351,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "flA5ndOyZbI",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 5211144,
       "peak": 32,
       "weeks": 31
@@ -549,7 +549,7 @@
       "title": "Man I Need",
       "artist": "Olivia Dean",
       "spotifyId": "1qbmS6ep2hbBRaEZFpn7BX",
-      "ytMusicId": "",
+      "ytMusicId": "fsGjRf-N71I",
       "streams": 4358219,
       "peak": 2,
       "weeks": 68
@@ -648,7 +648,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "TUqHM26lT5c",
+      "ytMusicId": "-O9IkB8NTaE",
       "streams": 4029306,
       "peak": 9,
       "weeks": 62
@@ -1209,7 +1209,7 @@
       "title": "brand new chanel$",
       "artist": "Slayyyter",
       "spotifyId": "3FZoov0ORtnr8TznSNI1y2",
-      "ytMusicId": "542_EpsMlwc",
+      "ytMusicId": "0YBrPK7Ro_w",
       "streams": 2947661,
       "peak": 110,
       "weeks": 7
@@ -1649,7 +1649,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "EgfsXTOn_pI",
+      "ytMusicId": "3-NM-fq7aq8",
       "streams": 2496572,
       "peak": 1,
       "weeks": 201
@@ -1660,7 +1660,7 @@
       "title": "Hold On, We're Going Home (w/ Majid Jordan)",
       "artist": "Drake",
       "spotifyId": "6jdOi5U5LBzQrc4c1VT983",
-      "ytMusicId": "KnkDL9lkbX8",
+      "ytMusicId": "IC9gZ2nM9Vg",
       "streams": 2494268,
       "peak": 1,
       "weeks": 118
@@ -1946,7 +1946,7 @@
       "title": "Christmas Eve / Sarajevo 12/24 - Instrumental",
       "artist": "Trans-Siberian Orchestra",
       "spotifyId": "3sBnSBnzpEYKpJYGsAIbup",
-      "ytMusicId": "Sy5oSsfD9NI",
+      "ytMusicId": "Tvxs9jD7fWE",
       "streams": 2289707,
       "peak": 71,
       "weeks": 8
@@ -2078,7 +2078,7 @@
       "title": "Love Me (w/ Drake, Future)",
       "artist": "Lil Wayne",
       "spotifyId": "2XHzzp1j4IfTNp1FTn7YFg",
-      "ytMusicId": "NajmHZ6kcUg",
+      "ytMusicId": "YNP0YJ5gq0M",
       "streams": 2239966,
       "peak": 11,
       "weeks": 135

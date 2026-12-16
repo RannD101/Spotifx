@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-15",
-  "lastUpdated": "2026-12-15T00:10:50.241Z",
+  "weekDate": "2026-12-16",
+  "lastUpdated": "2026-12-16T01:55:53.929Z",
   "tracks": [
     {
       "rank": 1,
@@ -65,7 +65,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "RNfL8JSw-1A",
+      "ytMusicId": "Qe1Bj7qIang",
       "streams": 3213187,
       "peak": 4,
       "weeks": 71
@@ -109,7 +109,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "lnYSTnTMGQo",
       "streams": 2720473,
       "peak": 5,
       "weeks": 63
@@ -175,7 +175,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "flA5ndOyZbI",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 2429076,
       "peak": 13,
       "weeks": 41
@@ -252,7 +252,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 2129477,
       "peak": 3,
       "weeks": 87
@@ -285,7 +285,7 @@
       "title": "Man I Need",
       "artist": "Olivia Dean",
       "spotifyId": "1qbmS6ep2hbBRaEZFpn7BX",
-      "ytMusicId": "",
+      "ytMusicId": "fsGjRf-N71I",
       "streams": 1946693,
       "peak": 1,
       "weeks": 69
@@ -472,7 +472,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "5LUfDEATQHM",
+      "ytMusicId": "xfGuCm74xAI",
       "streams": 1199723,
       "peak": 37,
       "weeks": 24
@@ -593,7 +593,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "8ypzDOWf-kU",
+      "ytMusicId": "gNctq-5Zx8I",
       "streams": 1068692,
       "peak": 32,
       "weeks": 38
@@ -857,7 +857,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "mRbMtXj-cvY",
       "streams": 897231,
       "peak": 26,
       "weeks": 9
@@ -967,7 +967,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "TUqHM26lT5c",
+      "ytMusicId": "-O9IkB8NTaE",
       "streams": 819773,
       "peak": 20,
       "weeks": 57
@@ -1143,7 +1143,7 @@
       "title": "brand new chanel$",
       "artist": "Slayyyter",
       "spotifyId": "3FZoov0ORtnr8TznSNI1y2",
-      "ytMusicId": "542_EpsMlwc",
+      "ytMusicId": "0YBrPK7Ro_w",
       "streams": 737906,
       "peak": 104,
       "weeks": 4
@@ -1330,7 +1330,7 @@
       "title": "2000 Miles - 2018 Remaster",
       "artist": "Pretenders",
       "spotifyId": "2d7DuwRgxXxh0IiR2JIPE3",
-      "ytMusicId": "A7WafebyeoQ",
+      "ytMusicId": "OsJLr0uceuo",
       "streams": 686212,
       "peak": 121,
       "weeks": 2
@@ -1396,7 +1396,7 @@
       "title": "Thank God It's Christmas",
       "artist": "Queen",
       "spotifyId": "2AEjZQblAZwdbcYA1qiexM",
-      "ytMusicId": "PZy03UDusjg",
+      "ytMusicId": "EmKFK4xCxiU",
       "streams": 670971,
       "peak": 127,
       "weeks": 1
@@ -1572,7 +1572,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "EgfsXTOn_pI",
+      "ytMusicId": "3-NM-fq7aq8",
       "streams": 634066,
       "peak": 1,
       "weeks": 417
@@ -1715,7 +1715,7 @@
       "title": "Zombie - 2025 Remastered",
       "artist": "The Cranberries",
       "spotifyId": "3gjHnylel3PTRpjS44ocqr",
-      "ytMusicId": "yGxHDmHoqXc",
+      "ytMusicId": "NeK3FOAOw1M",
       "streams": 608997,
       "peak": 45,
       "weeks": 35
@@ -2067,7 +2067,7 @@
       "title": "Easy Lover (w/ Phil Collins)",
       "artist": "Philip Bailey",
       "spotifyId": "5LYJ631w9ps5h9tdvac7yP",
-      "ytMusicId": "88QVKw7SFJA",
+      "ytMusicId": "QtGpBIzxd5U",
       "streams": 555864,
       "peak": 149,
       "weeks": 7
@@ -2122,7 +2122,7 @@
       "title": "Bitter Sweet Symphony",
       "artist": "The Verve",
       "spotifyId": "57iDDD9N9tTWe75x6qhStw",
-      "ytMusicId": "1WTATreAg08",
+      "ytMusicId": "JnRw8bXVbPI",
       "streams": 545932,
       "peak": 66,
       "weeks": 96

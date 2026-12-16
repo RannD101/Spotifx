@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-15",
-  "lastUpdated": "2026-12-15T00:08:20.654Z",
+  "weekDate": "2026-12-16",
+  "lastUpdated": "2026-12-16T01:53:26.526Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "ItfyK4y0TQo",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 0,
       "peak": 1,
       "weeks": 12
@@ -230,7 +230,7 @@
       "title": "Aarzu (w/ Khan, Madhurxo)",
       "artist": "Noor",
       "spotifyId": "0wHYuCTWPntEgWiUVED4wB",
-      "ytMusicId": "9lvaV_DklFI",
+      "ytMusicId": "slN2QlYr_-c",
       "streams": 0,
       "peak": 17,
       "weeks": 33
@@ -725,7 +725,7 @@
       "title": "Tu Jaane Na (w/ Pritam)",
       "artist": "Atif Aslam",
       "spotifyId": "5vGiuYFSGekGLgbxhV1rD5",
-      "ytMusicId": "",
+      "ytMusicId": "FA_J8XwpCaQ",
       "streams": 0,
       "peak": 48,
       "weeks": 269
@@ -769,7 +769,7 @@
       "title": "Filam (w/ Jaiveer Thakur, Prodbysoundscape)",
       "artist": "Duryodhan Rana",
       "spotifyId": "6bCuGyX5h5f1gr5Ugdd1c2",
-      "ytMusicId": "BbYZihKA8wM",
+      "ytMusicId": "-XyR6-4xjqg",
       "streams": 0,
       "peak": 70,
       "weeks": 8
@@ -824,7 +824,7 @@
       "title": "Raabta (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "6FjbAnaPRPwiP3sciEYctO",
-      "ytMusicId": "_A31x5lu2kA",
+      "ytMusicId": "aVPwXQgY2QI",
       "streams": 0,
       "peak": 33,
       "weeks": 212
@@ -923,7 +923,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "F1jwjElaKKc",
+      "ytMusicId": "n81MOm06wFo",
       "streams": 0,
       "peak": 7,
       "weeks": 52
@@ -945,7 +945,7 @@
       "title": "Brownie (w/ Gur Sidhu)",
       "artist": "Cheema Y",
       "spotifyId": "1djJFQIyEs1IZZZziKQFdW",
-      "ytMusicId": "37ueAQ9O8d0",
+      "ytMusicId": "Z9BO74_1oCk",
       "streams": 0,
       "peak": 62,
       "weeks": 2
@@ -1253,7 +1253,7 @@
       "title": "Raanjhan (From \"Do Patti\") (w/ Parampara Tandon, Kausar Munir)",
       "artist": "Sachet-Parampara",
       "spotifyId": "4vHRQnzGcKEtqsLH70tAms",
-      "ytMusicId": "7Iqe_yCYwvM",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 1,
       "weeks": 112
@@ -1264,7 +1264,7 @@
       "title": "Udi Udi (w/ Sarkar, Hruday)",
       "artist": "Aneesh",
       "spotifyId": "4ROldgaRDDAI2VP8rWkjat",
-      "ytMusicId": "3tFlWHAKC5o",
+      "ytMusicId": "_xr4Xijw9Pw",
       "streams": 0,
       "peak": 12,
       "weeks": 29
@@ -1275,7 +1275,7 @@
       "title": "Maahi (w/ Toshi Sabri)",
       "artist": "Shaarib Toshi",
       "spotifyId": "4bIQXffbALkCC0Xo6aTicP",
-      "ytMusicId": "L0FzCiuTVEw",
+      "ytMusicId": "KyBwn4yI0eE",
       "streams": 0,
       "peak": 54,
       "weeks": 82
@@ -1286,7 +1286,7 @@
       "title": "Vaaroon (w/ Romy, Ginny Diwan)",
       "artist": "Anand Bhaskar",
       "spotifyId": "4sgYmcu4FKb1ZC6qBlxMiw",
-      "ytMusicId": "aiR3MSxIww0",
+      "ytMusicId": "pMnCDFzDJZ0",
       "streams": 0,
       "peak": 44,
       "weeks": 75
@@ -1484,7 +1484,7 @@
       "title": "Alfaaz - Vocals (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "22O7lA56jLJee5p0XR8UNz",
-      "ytMusicId": "Uy2EiEyo6Lo",
+      "ytMusicId": "ItfyK4y0TQo",
       "streams": 0,
       "peak": 26,
       "weeks": 7
@@ -1583,7 +1583,7 @@
       "title": "Lae Dooba (w/ Manoj Muntashir)",
       "artist": "Sunidhi Chauhan",
       "spotifyId": "4x4yd51V2SFlaZJXCuT05R",
-      "ytMusicId": "X_i-iIcz1d0",
+      "ytMusicId": "hQ_Gf0cVeg8",
       "streams": 0,
       "peak": 79,
       "weeks": 40
@@ -2045,7 +2045,7 @@
       "title": "Meri Banogi Kya (w/ Rajat Nagpal)",
       "artist": "Rito Riba",
       "spotifyId": "6gprR0rGv59wALbBU7yZkl",
-      "ytMusicId": "hlbTxlBuA-I",
+      "ytMusicId": "Xw7oCcKOjnU",
       "streams": 0,
       "peak": 98,
       "weeks": 22
