@@ -2,7 +2,7 @@
   "country": "gb",
   "countryName": "United Kingdom",
   "weekDate": "2026-12-16",
-  "lastUpdated": "2026-12-16T01:55:53.929Z",
+  "lastUpdated": "2026-12-16T16:40:26.324Z",
   "tracks": [
     {
       "rank": 1,
@@ -65,7 +65,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "Qe1Bj7qIang",
+      "ytMusicId": "RNfL8JSw-1A",
       "streams": 3213187,
       "peak": 4,
       "weeks": 71
@@ -109,7 +109,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "lnYSTnTMGQo",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 2720473,
       "peak": 5,
       "weeks": 63
@@ -252,7 +252,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "EVctSiqceA0",
+      "ytMusicId": "Meh4tHXaaGM",
       "streams": 2129477,
       "peak": 3,
       "weeks": 87
@@ -593,7 +593,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "gNctq-5Zx8I",
+      "ytMusicId": "_J_Ou4xjtXg",
       "streams": 1068692,
       "peak": 32,
       "weeks": 38
@@ -857,7 +857,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "mRbMtXj-cvY",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 897231,
       "peak": 26,
       "weeks": 9
@@ -1011,7 +1011,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "QFx3MWkn3Zo",
+      "ytMusicId": "2GX4dDAJGGw",
       "streams": 797907,
       "peak": 92,
       "weeks": 2
@@ -1715,7 +1715,7 @@
       "title": "Zombie - 2025 Remastered",
       "artist": "The Cranberries",
       "spotifyId": "3gjHnylel3PTRpjS44ocqr",
-      "ytMusicId": "NeK3FOAOw1M",
+      "ytMusicId": "yGxHDmHoqXc",
       "streams": 608997,
       "peak": 45,
       "weeks": 35
@@ -2067,7 +2067,7 @@
       "title": "Easy Lover (w/ Phil Collins)",
       "artist": "Philip Bailey",
       "spotifyId": "5LYJ631w9ps5h9tdvac7yP",
-      "ytMusicId": "QtGpBIzxd5U",
+      "ytMusicId": "88QVKw7SFJA",
       "streams": 555864,
       "peak": 149,
       "weeks": 7
