@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-16",
-  "lastUpdated": "2026-12-16T16:40:26.324Z",
+  "weekDate": "2026-12-17",
+  "lastUpdated": "2026-12-17T12:18:16.682Z",
   "tracks": [
     {
       "rank": 1,
@@ -109,7 +109,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "lnYSTnTMGQo",
       "streams": 2720473,
       "peak": 5,
       "weeks": 63
@@ -252,7 +252,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 2129477,
       "peak": 3,
       "weeks": 87
@@ -593,7 +593,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "_J_Ou4xjtXg",
+      "ytMusicId": "dOLozHKy_oU",
       "streams": 1068692,
       "peak": 32,
       "weeks": 38
@@ -680,7 +680,7 @@
       "change": "-15",
       "title": "Boston",
       "artist": "STELLA LEFTY",
-      "spotifyId": "36idurZmYRjJ56KQ8JD9bN",
+      "spotifyId": "2QihEF7BIfPCJjkB0c4Rrv",
       "ytMusicId": "OzAmRkR33eo",
       "streams": 1008081,
       "peak": 11,
@@ -857,7 +857,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "JGoxL7GMG5k",
       "streams": 897231,
       "peak": 26,
       "weeks": 9
@@ -1011,7 +1011,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "2GX4dDAJGGw",
+      "ytMusicId": "gUvVZ2lMw8Q",
       "streams": 797907,
       "peak": 92,
       "weeks": 2
@@ -1022,7 +1022,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "ZnTmn_bp4D8",
+      "ytMusicId": "Dyd1WZubfgE",
       "streams": 784878,
       "peak": 93,
       "weeks": 2
@@ -1330,7 +1330,7 @@
       "title": "2000 Miles - 2018 Remaster",
       "artist": "Pretenders",
       "spotifyId": "2d7DuwRgxXxh0IiR2JIPE3",
-      "ytMusicId": "OsJLr0uceuo",
+      "ytMusicId": "A7WafebyeoQ",
       "streams": 686212,
       "peak": 121,
       "weeks": 2
@@ -1407,7 +1407,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "iPi9PSU589k",
+      "ytMusicId": "U6kRYKvWF1E",
       "streams": 670379,
       "peak": 71,
       "weeks": 12
@@ -1715,7 +1715,7 @@
       "title": "Zombie - 2025 Remastered",
       "artist": "The Cranberries",
       "spotifyId": "3gjHnylel3PTRpjS44ocqr",
-      "ytMusicId": "yGxHDmHoqXc",
+      "ytMusicId": "7L_MwBsKXVQ",
       "streams": 608997,
       "peak": 45,
       "weeks": 35
@@ -1913,7 +1913,7 @@
       "title": "Christmas Time Is Here - Vocal / Remastered 2026",
       "artist": "Vince Guaraldi Trio",
       "spotifyId": "7blMiCmiTPxpFuJVHWfCi8",
-      "ytMusicId": "pOz5wfCnEMw",
+      "ytMusicId": "BhVUi5cnnf0",
       "streams": 581843,
       "peak": 174,
       "weeks": 1
@@ -2067,7 +2067,7 @@
       "title": "Easy Lover (w/ Phil Collins)",
       "artist": "Philip Bailey",
       "spotifyId": "5LYJ631w9ps5h9tdvac7yP",
-      "ytMusicId": "88QVKw7SFJA",
+      "ytMusicId": "QtGpBIzxd5U",
       "streams": 555864,
       "peak": 149,
       "weeks": 7
