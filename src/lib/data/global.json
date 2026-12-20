@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-19",
-  "lastUpdated": "2026-12-19T11:20:20.120Z",
+  "weekDate": "2026-12-20",
+  "lastUpdated": "2026-12-20T11:29:29.191Z",
   "tracks": [
     {
       "rank": 1,
@@ -32,7 +32,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "RNfL8JSw-1A",
+      "ytMusicId": "ePej8uSIY8A",
       "streams": 35983379,
       "peak": 3,
       "weeks": 70
@@ -329,7 +329,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "MaZ5UJWTw7A",
+      "ytMusicId": "aWkPBCF8rFU",
       "streams": 16992294,
       "peak": 1,
       "weeks": 41
@@ -857,7 +857,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "xNKOrBA9Sp0",
+      "ytMusicId": "3_g2un5M350",
       "streams": 12376411,
       "peak": 1,
       "weeks": 338
@@ -989,7 +989,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "iTEco0dGlJY",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 11512526,
       "peak": 19,
       "weeks": 57
@@ -1088,7 +1088,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "bWvyCZIS5Xk",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 11213771,
       "peak": 37,
       "weeks": 11
@@ -1099,7 +1099,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "wdqupRP7UNk",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 11165284,
       "peak": 25,
       "weeks": 10
@@ -1627,7 +1627,7 @@
       "title": "On The Floor (w/ Pitbull)",
       "artist": "Jennifer Lopez",
       "spotifyId": "3C0nOe05EIt1390bVABLyN",
-      "ytMusicId": "KIpUY1bWOYI",
+      "ytMusicId": "9lybsz-7TFM",
       "streams": 9481369,
       "peak": 25,
       "weeks": 30
@@ -1693,7 +1693,7 @@
       "title": "Resenha dos Amigos 4.0 (w/ Luan Pereira, Zé Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",
       "artist": "DG e Batidão Stronda",
       "spotifyId": "7xLy44zC4Ox0nCn4Orlwgu",
-      "ytMusicId": "Uv_wx-jFrwk",
+      "ytMusicId": "i-z6xtJuZEM",
       "streams": 9285853,
       "peak": 154,
       "weeks": 1
@@ -1825,7 +1825,7 @@
       "title": "Umbrella (w/ JAŸ-Z)",
       "artist": "Rihanna",
       "spotifyId": "2yPoXCs7BSIUrucMdK5PzV",
-      "ytMusicId": "xv4aMLX3-qo",
+      "ytMusicId": "xXD5tltX9Pg",
       "streams": 9013219,
       "peak": 59,
       "weeks": 32

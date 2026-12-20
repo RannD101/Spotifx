@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-19",
-  "lastUpdated": "2026-12-19T11:24:53.016Z",
+  "weekDate": "2026-12-20",
+  "lastUpdated": "2026-12-20T11:34:05.421Z",
   "tracks": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "RNfL8JSw-1A",
+      "ytMusicId": "ePej8uSIY8A",
       "streams": 13705167,
       "peak": 2,
       "weeks": 81
@@ -230,7 +230,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "wdqupRP7UNk",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 6239198,
       "peak": 13,
       "weeks": 13
@@ -505,7 +505,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "iTEco0dGlJY",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 4699176,
       "peak": 9,
       "weeks": 63
@@ -1033,7 +1033,7 @@
       "title": "cigarette smoke",
       "artist": "Olivia Rodrigo",
       "spotifyId": "0e4u0sFRGxHL4U2iFBrUvZ",
-      "ytMusicId": "EkslxOZ3Dc8",
+      "ytMusicId": "ldmwAfO_jVs",
       "streams": 2972264,
       "peak": 16,
       "weeks": 18
@@ -1473,7 +1473,7 @@
       "title": "Caroling, Caroling - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "2wshKBjqHNQrGDU6uFwcJM",
-      "ytMusicId": "qGqSq4Ii5YY",
+      "ytMusicId": "oX4FMhTbAdc",
       "streams": 2599039,
       "peak": 134,
       "weeks": 1
@@ -1495,7 +1495,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "j99vw-6gkBc",
+      "ytMusicId": "ZnTmn_bp4D8",
       "streams": 2581140,
       "peak": 136,
       "weeks": 3
@@ -1594,7 +1594,7 @@
       "title": "Frosty The Snowman",
       "artist": "Ella Fitzgerald",
       "spotifyId": "65irrLqfCMRiO3p87P4C0D",
-      "ytMusicId": "40OwzSognRY",
+      "ytMusicId": "YQGdAfkZqVo",
       "streams": 2520231,
       "peak": 78,
       "weeks": 10
@@ -1660,7 +1660,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "MaZ5UJWTw7A",
+      "ytMusicId": "aWkPBCF8rFU",
       "streams": 2457959,
       "peak": 3,
       "weeks": 36
@@ -1759,7 +1759,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "TIlP3u4s6JQ",
+      "ytMusicId": "usb-CHJJVLM",
       "streams": 2399793,
       "peak": 126,
       "weeks": 3
@@ -1825,7 +1825,7 @@
       "title": "Flashing Lights (w/ Dwele)",
       "artist": "Kanye West",
       "spotifyId": "5TRPicyLGbAF2LGBFbHGvO",
-      "ytMusicId": "tpT7H7qIHIo",
+      "ytMusicId": "ZAz3rnLGthg",
       "streams": 2377215,
       "peak": 47,
       "weeks": 189
@@ -2155,7 +2155,7 @@
       "title": "Cool Yule (w/ The Commanders)",
       "artist": "Louis Armstrong",
       "spotifyId": "33GkcZ89Aj254FaJoFwCl9",
-      "ytMusicId": "pg_j2JtDqQ8",
+      "ytMusicId": "Xab-QP5dKjE",
       "streams": 2249677,
       "peak": 80,
       "weeks": 12

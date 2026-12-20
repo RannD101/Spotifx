@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-19",
-  "lastUpdated": "2026-12-19T11:23:26.318Z",
+  "weekDate": "2026-12-20",
+  "lastUpdated": "2026-12-20T11:32:38.551Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "bWvyCZIS5Xk",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 0,
       "peak": 1,
       "weeks": 13
@@ -32,7 +32,7 @@
       "title": "Dilruba Dilnasheen (w/ Siddhant Kaushal)",
       "artist": "Rito Riba",
       "spotifyId": "3ZhV3K4tmdYofyLKPS5KqF",
-      "ytMusicId": "cw-Jnb6IIEA",
+      "ytMusicId": "RCozGLv8Vvo",
       "streams": 0,
       "peak": 2,
       "weeks": 7
@@ -131,7 +131,7 @@
       "title": "Gehra Hua (w/ Arijit Singh, Irshad Kamil, Armaan Khan)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "5MCbGWnNLLjoHpbDO3BOgi",
-      "ytMusicId": "dY0b8Cj8BtM",
+      "ytMusicId": "mN51JBVFZWw",
       "streams": 0,
       "peak": 1,
       "weeks": 53
@@ -428,7 +428,7 @@
       "title": "Nazar Lagi (w/ Asees Kaur)",
       "artist": "Goldie Sohel",
       "spotifyId": "3MC7xAf4DcyWYnYfU933rj",
-      "ytMusicId": "4E9Htfd0aZs",
+      "ytMusicId": "-Sddr4IcHDM",
       "streams": 0,
       "peak": 39,
       "weeks": 7
@@ -505,7 +505,7 @@
       "title": "Tu Thodi Der Aur Thehar Ja (w/ Farhan Saeed, Kumaar)",
       "artist": "Shreya Ghoshal",
       "spotifyId": "2Rz2F6KoLH6TtbX4TZ2qcP",
-      "ytMusicId": "UhYYsdOgwKo",
+      "ytMusicId": "xuBwv7yyjR8",
       "streams": 0,
       "peak": 10,
       "weeks": 25
@@ -582,7 +582,7 @@
       "title": "Saiyaara (w/ Faheem Abdullah, Arslan Nizami, Irshad Kamil)",
       "artist": "Tanishk Bagchi",
       "spotifyId": "5SSZtFWdrmFV4MxtlRA13N",
-      "ytMusicId": "ReIxyMeMz0k",
+      "ytMusicId": "4y7LQoEwWOo",
       "streams": 0,
       "peak": 2,
       "weeks": 61
@@ -626,7 +626,7 @@
       "title": "Tu Mil Jaaye (From \"KING\") (w/ Ed Sheeran, Arijit Singh, Kumaar, Madhubanti Bagchi)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2g20aO38HBLIpg6NbCrjE3",
-      "ytMusicId": "OYp8KCcD-nM",
+      "ytMusicId": "XPDec1vxj6s",
       "streams": 0,
       "peak": 40,
       "weeks": 6
@@ -681,7 +681,7 @@
       "title": "Jeene Laga Hoon (w/ Shreya Ghoshal, Sachin-Jigar)",
       "artist": "Atif Aslam",
       "spotifyId": "3t3wsY5IdLVzB9WidegJSU",
-      "ytMusicId": "j2m2HFLVXgQ",
+      "ytMusicId": "0wNmT99M1Iw",
       "streams": 0,
       "peak": 28,
       "weeks": 119
@@ -879,7 +879,7 @@
       "title": "Oorum Blood (w/ Paal Dabba, Bhumi, Deepthi Suresh)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "4pCXTYAPgdzMTCsDdDwjy3",
-      "ytMusicId": "tbkC0fdgjI4",
+      "ytMusicId": "KmQiD0g6lZE",
       "streams": 0,
       "peak": 5,
       "weeks": 68
@@ -1088,7 +1088,7 @@
       "title": "Zeher (w/ JVSTSAYIN)",
       "artist": "Praagya",
       "spotifyId": "5RllatX32881vD4af0SgUl",
-      "ytMusicId": "b8DP2JEfPUc",
+      "ytMusicId": "aH0FWovgQog",
       "streams": 0,
       "peak": 99,
       "weeks": 1
@@ -1198,7 +1198,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "m4xMTll2QSA",
+      "ytMusicId": "TKV9C7xa8CA",
       "streams": 0,
       "peak": 45,
       "weeks": 9
@@ -1418,7 +1418,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "xNKOrBA9Sp0",
+      "ytMusicId": "3_g2un5M350",
       "streams": 0,
       "peak": 12,
       "weeks": 281
@@ -1561,7 +1561,7 @@
       "title": "Tera Chehra (w/ Arijit Singh)",
       "artist": "Himesh Reshammiya",
       "spotifyId": "0fU73va0bnroitbOzudBU4",
-      "ytMusicId": "OTMlipnqMyA",
+      "ytMusicId": "VMmLBjcEXrM",
       "streams": 0,
       "peak": 68,
       "weeks": 57
