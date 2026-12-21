@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-20",
-  "lastUpdated": "2026-12-20T11:34:56.178Z",
+  "weekDate": "2026-12-21",
+  "lastUpdated": "2026-12-21T14:03:44.037Z",
   "tracks": [
     {
       "rank": 1,
@@ -32,7 +32,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "ePej8uSIY8A",
+      "ytMusicId": "RNfL8JSw-1A",
       "streams": 3675575,
       "peak": 3,
       "weeks": 72
@@ -86,7 +86,7 @@
       "change": "+11",
       "title": "Step Into Christmas",
       "artist": "Elton John",
-      "spotifyId": "11P4sSu6BH2lAbWk1sL6cK",
+      "spotifyId": "6sBWmE23q6xQHlnEZ8jYPT",
       "ytMusicId": "755eNcwjpMU",
       "streams": 3216135,
       "peak": 7,
@@ -439,7 +439,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "CJsNB5CT3DA",
+      "ytMusicId": "I5WobqdDnbo",
       "streams": 1315323,
       "peak": 32,
       "weeks": 39
@@ -725,7 +725,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "gApZ8FfXjzU",
       "streams": 994974,
       "peak": 26,
       "weeks": 10
@@ -812,7 +812,7 @@
       "change": "-19",
       "title": "VOGUE (w/ Tame Impala, FKA twigs)",
       "artist": "Don Toliver",
-      "spotifyId": "3QfpOyHrXIma6x7Im5n0MF",
+      "spotifyId": "0KZi2EIPlUGzm75Mcp9MGo",
       "ytMusicId": "3WRzO0nFX4A",
       "streams": 913220,
       "peak": 55,
@@ -857,7 +857,7 @@
       "title": "Like It's Christmas",
       "artist": "Jonas Brothers",
       "spotifyId": "1OjmlSFuzYflWjSMTCyTJv",
-      "ytMusicId": "2pPhuG_VJgA",
+      "ytMusicId": "cUdQcHIYXGI",
       "streams": 899071,
       "peak": 73,
       "weeks": 15
@@ -1022,7 +1022,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "QFx3MWkn3Zo",
+      "ytMusicId": "XoCy8z2lR7k",
       "streams": 807791,
       "peak": 92,
       "weeks": 3
@@ -1253,7 +1253,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "aWkPBCF8rFU",
+      "ytMusicId": "MaZ5UJWTw7A",
       "streams": 709042,
       "peak": 4,
       "weeks": 36
@@ -2067,7 +2067,7 @@
       "title": "Un-thinkable (I'm Ready) (w/ Drake)",
       "artist": "Alicia Keys",
       "spotifyId": "4o4wEDRqotccDTXiQ7TORu",
-      "ytMusicId": "vHLZdxaT3jI",
+      "ytMusicId": "sLF-OnxdiDU",
       "streams": 554690,
       "peak": 169,
       "weeks": 8
@@ -2188,7 +2188,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 541427,
       "peak": 103,
       "weeks": 162

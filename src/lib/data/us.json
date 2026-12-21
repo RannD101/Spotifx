@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-20",
-  "lastUpdated": "2026-12-20T11:34:05.421Z",
+  "weekDate": "2026-12-21",
+  "lastUpdated": "2026-12-21T14:02:50.745Z",
   "tracks": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "ePej8uSIY8A",
+      "ytMusicId": "RNfL8JSw-1A",
       "streams": 13705167,
       "peak": 2,
       "weeks": 81
@@ -142,7 +142,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "CJsNB5CT3DA",
+      "ytMusicId": "I5WobqdDnbo",
       "streams": 7812928,
       "peak": 13,
       "weeks": 54
@@ -218,7 +218,7 @@
       "change": "-14",
       "title": "VOGUE (w/ Tame Impala, FKA twigs)",
       "artist": "Don Toliver",
-      "spotifyId": "3QfpOyHrXIma6x7Im5n0MF",
+      "spotifyId": "0KZi2EIPlUGzm75Mcp9MGo",
       "ytMusicId": "3WRzO0nFX4A",
       "streams": 6406573,
       "peak": 6,
@@ -230,7 +230,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "gApZ8FfXjzU",
       "streams": 6239198,
       "peak": 13,
       "weeks": 13
@@ -395,7 +395,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "QFx3MWkn3Zo",
+      "ytMusicId": "XoCy8z2lR7k",
       "streams": 5248082,
       "peak": 36,
       "weeks": 4
@@ -405,7 +405,7 @@
       "change": "+43",
       "title": "Step Into Christmas",
       "artist": "Elton John",
-      "spotifyId": "11P4sSu6BH2lAbWk1sL6cK",
+      "spotifyId": "6sBWmE23q6xQHlnEZ8jYPT",
       "ytMusicId": "755eNcwjpMU",
       "streams": 5203038,
       "peak": 37,
@@ -516,7 +516,7 @@
       "title": "Like It's Christmas",
       "artist": "Jonas Brothers",
       "spotifyId": "1OjmlSFuzYflWjSMTCyTJv",
-      "ytMusicId": "2pPhuG_VJgA",
+      "ytMusicId": "cUdQcHIYXGI",
       "streams": 4623980,
       "peak": 47,
       "weeks": 25
@@ -1473,7 +1473,7 @@
       "title": "Caroling, Caroling - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "2wshKBjqHNQrGDU6uFwcJM",
-      "ytMusicId": "oX4FMhTbAdc",
+      "ytMusicId": "qGqSq4Ii5YY",
       "streams": 2599039,
       "peak": 134,
       "weeks": 1
@@ -1660,7 +1660,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "aWkPBCF8rFU",
+      "ytMusicId": "MaZ5UJWTw7A",
       "streams": 2457959,
       "peak": 3,
       "weeks": 36
@@ -1770,7 +1770,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 2399278,
       "peak": 60,
       "weeks": 123
@@ -1791,7 +1791,7 @@
       "change": "RE",
       "title": "Winter Wonderland - Remastered 2006",
       "artist": "Bing Crosby",
-      "spotifyId": "2IuUMx3uxxJAHcH41aYtn0",
+      "spotifyId": "4tP0EG1BIEMlH3pmqXBYOt",
       "ytMusicId": "ngJPlhrd_Iw",
       "streams": 2390998,
       "peak": 150,
@@ -2155,7 +2155,7 @@
       "title": "Cool Yule (w/ The Commanders)",
       "artist": "Louis Armstrong",
       "spotifyId": "33GkcZ89Aj254FaJoFwCl9",
-      "ytMusicId": "Xab-QP5dKjE",
+      "ytMusicId": "Dssg6EGEGzA",
       "streams": 2249677,
       "peak": 80,
       "weeks": 12
