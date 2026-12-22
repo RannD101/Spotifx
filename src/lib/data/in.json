@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-21",
-  "lastUpdated": "2026-12-21T14:01:25.708Z",
+  "weekDate": "2026-12-22",
+  "lastUpdated": "2026-12-22T13:22:16.558Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "slN2QlYr_-c",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 0,
       "peak": 1,
       "weeks": 13
@@ -219,7 +219,7 @@
       "title": "Aarzu (w/ Khan, Madhurxo)",
       "artist": "Noor",
       "spotifyId": "0wHYuCTWPntEgWiUVED4wB",
-      "ytMusicId": "slN2QlYr_-c",
+      "ytMusicId": "9lvaV_DklFI",
       "streams": 0,
       "peak": 17,
       "weeks": 34
@@ -505,7 +505,7 @@
       "title": "Tu Thodi Der Aur Thehar Ja (w/ Farhan Saeed, Kumaar)",
       "artist": "Shreya Ghoshal",
       "spotifyId": "2Rz2F6KoLH6TtbX4TZ2qcP",
-      "ytMusicId": "UhYYsdOgwKo",
+      "ytMusicId": "xuBwv7yyjR8",
       "streams": 0,
       "peak": 10,
       "weeks": 25
@@ -681,7 +681,7 @@
       "title": "Jeene Laga Hoon (w/ Shreya Ghoshal, Sachin-Jigar)",
       "artist": "Atif Aslam",
       "spotifyId": "3t3wsY5IdLVzB9WidegJSU",
-      "ytMusicId": "j2m2HFLVXgQ",
+      "ytMusicId": "3M3o3Ak1qBY",
       "streams": 0,
       "peak": 28,
       "weeks": 119
@@ -846,7 +846,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "kjJ93WGYyU0",
+      "ytMusicId": "a8BDv5EOGPE",
       "streams": 0,
       "peak": 7,
       "weeks": 53
@@ -1121,7 +1121,7 @@
       "title": "Brownie (w/ Gur Sidhu)",
       "artist": "Cheema Y",
       "spotifyId": "1djJFQIyEs1IZZZziKQFdW",
-      "ytMusicId": "uplEN0YY7MM",
+      "ytMusicId": "mXpvbLDEVgQ",
       "streams": 0,
       "peak": 62,
       "weeks": 3
@@ -1198,7 +1198,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "m4xMTll2QSA",
+      "ytMusicId": "TKV9C7xa8CA",
       "streams": 0,
       "peak": 45,
       "weeks": 9
@@ -1418,7 +1418,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "xNKOrBA9Sp0",
+      "ytMusicId": "3_g2un5M350",
       "streams": 0,
       "peak": 12,
       "weeks": 281
@@ -1616,7 +1616,7 @@
       "title": "Veera Veera (From \"O.M: Operation Mole - Telugu\") (w/ Ritesh G Rao, Kasarla Shyam)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "6Yta1AlfBwZL5qZDTInBFF",
-      "ytMusicId": "",
+      "ytMusicId": "ebrQN6zFBzU",
       "streams": 0,
       "peak": 147,
       "weeks": 2
@@ -1858,7 +1858,7 @@
       "title": "Tujhe Kitna Chahne Lage (From \"Kabir Singh\") (w/ Mithoon)",
       "artist": "Arijit Singh",
       "spotifyId": "2Fv2injs4qAm8mJBGaxVKU",
-      "ytMusicId": "",
+      "ytMusicId": "Pm0Ga7R-vrM",
       "streams": 0,
       "peak": 2,
       "weeks": 394
