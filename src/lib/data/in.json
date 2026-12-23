@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-22",
-  "lastUpdated": "2026-12-22T13:22:16.558Z",
+  "weekDate": "2026-12-23",
+  "lastUpdated": "2026-12-23T13:02:10.316Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "j7jBkFHHj1A",
+      "ytMusicId": "bWvyCZIS5Xk",
       "streams": 0,
       "peak": 1,
       "weeks": 13
@@ -351,7 +351,7 @@
       "title": "Pavazha Malli (w/ Shruti Haasan, Vivek)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "4yur1GSBfuS1VADyUYocqd",
-      "ytMusicId": "5Olm6geycS4",
+      "ytMusicId": "CvvsvZii2IQ",
       "streams": 0,
       "peak": 5,
       "weeks": 41
@@ -681,7 +681,7 @@
       "title": "Jeene Laga Hoon (w/ Shreya Ghoshal, Sachin-Jigar)",
       "artist": "Atif Aslam",
       "spotifyId": "3t3wsY5IdLVzB9WidegJSU",
-      "ytMusicId": "3M3o3Ak1qBY",
+      "ytMusicId": "j2m2HFLVXgQ",
       "streams": 0,
       "peak": 28,
       "weeks": 119
@@ -846,7 +846,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "a8BDv5EOGPE",
+      "ytMusicId": "u86NQYJSFFA",
       "streams": 0,
       "peak": 7,
       "weeks": 53
@@ -912,7 +912,7 @@
       "title": "Sheesha (w/ Swara Verma)",
       "artist": "Mitta Ror",
       "spotifyId": "412poAqbwD8OC0dYD1nBkV",
-      "ytMusicId": "tFKoFaLrpE4",
+      "ytMusicId": "dPu3tdsUSVM",
       "streams": 0,
       "peak": 2,
       "weeks": 48
@@ -1121,7 +1121,7 @@
       "title": "Brownie (w/ Gur Sidhu)",
       "artist": "Cheema Y",
       "spotifyId": "1djJFQIyEs1IZZZziKQFdW",
-      "ytMusicId": "mXpvbLDEVgQ",
+      "ytMusicId": "uplEN0YY7MM",
       "streams": 0,
       "peak": 62,
       "weeks": 3
@@ -1154,7 +1154,7 @@
       "title": "Yeh Fitoor Mera (w/ Arijit Singh)",
       "artist": "Amit Trivedi",
       "spotifyId": "7kvLAPEnEPlSbhZDlHFv0p",
-      "ytMusicId": "Zkqhiil2kSo",
+      "ytMusicId": "xerLyYe2rR8",
       "streams": 0,
       "peak": 57,
       "weeks": 33
@@ -1198,7 +1198,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "TKV9C7xa8CA",
+      "ytMusicId": "vW25e7ZlqVs",
       "streams": 0,
       "peak": 45,
       "weeks": 9
@@ -1220,7 +1220,7 @@
       "title": "Raanjhan (From \"Do Patti\") (w/ Parampara Tandon, Kausar Munir)",
       "artist": "Sachet-Parampara",
       "spotifyId": "4vHRQnzGcKEtqsLH70tAms",
-      "ytMusicId": "",
+      "ytMusicId": "7Iqe_yCYwvM",
       "streams": 0,
       "peak": 1,
       "weeks": 113
@@ -1484,7 +1484,7 @@
       "title": "Chann (From \"Udta Teer\") (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "2oxJR1QaLRhLMDVZGhf2y2",
-      "ytMusicId": "",
+      "ytMusicId": "wngB2lcdNas",
       "streams": 0,
       "peak": 120,
       "weeks": 7
@@ -2144,7 +2144,7 @@
       "title": "Ae Dil Hai Mushkil Title Track (From \"Ae Dil Hai Mushkil\") (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "1UWacd8x8tPPwmrPB1MoBI",
-      "ytMusicId": "wx89ZdkwtS8",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 66,
       "weeks": 342

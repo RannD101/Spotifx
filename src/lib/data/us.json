@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-22",
-  "lastUpdated": "2026-12-22T13:23:44.615Z",
+  "weekDate": "2026-12-23",
+  "lastUpdated": "2026-12-23T13:03:34.756Z",
   "tracks": [
     {
       "rank": 1,
@@ -142,7 +142,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "dOLozHKy_oU",
+      "ytMusicId": "7lmdpXsqkS4",
       "streams": 7812928,
       "peak": 13,
       "weeks": 54
@@ -230,7 +230,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "gApZ8FfXjzU",
+      "ytMusicId": "JGoxL7GMG5k",
       "streams": 6239198,
       "peak": 13,
       "weeks": 13
@@ -263,7 +263,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "7Ux2h2H313U",
+      "ytMusicId": "P_dI6fVZwd0",
       "streams": 6097552,
       "peak": 5,
       "weeks": 65
@@ -395,7 +395,7 @@
       "title": "Santa Baby (w/ Henri René and His Orchestra)",
       "artist": "Eartha Kitt",
       "spotifyId": "3EO3fBZjoiiNPozbdplKJf",
-      "ytMusicId": "XoCy8z2lR7k",
+      "ytMusicId": "QFx3MWkn3Zo",
       "streams": 5248082,
       "peak": 36,
       "weeks": 4
@@ -505,7 +505,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "zCB7dQlwknM",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 4699176,
       "peak": 9,
       "weeks": 63
@@ -1033,7 +1033,7 @@
       "title": "cigarette smoke",
       "artist": "Olivia Rodrigo",
       "spotifyId": "0e4u0sFRGxHL4U2iFBrUvZ",
-      "ytMusicId": "ldmwAfO_jVs",
+      "ytMusicId": "EkslxOZ3Dc8",
       "streams": 2972264,
       "peak": 16,
       "weeks": 18
@@ -1671,7 +1671,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "LF70KJYYbuc",
+      "ytMusicId": "W7x6tkay2OA",
       "streams": 2444131,
       "peak": 42,
       "weeks": 9
@@ -1770,7 +1770,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 2399278,
       "peak": 60,
       "weeks": 123
@@ -2155,7 +2155,7 @@
       "title": "Cool Yule (w/ The Commanders)",
       "artist": "Louis Armstrong",
       "spotifyId": "33GkcZ89Aj254FaJoFwCl9",
-      "ytMusicId": "Dssg6EGEGzA",
+      "ytMusicId": "HCEijqXJC9Y",
       "streams": 2249677,
       "peak": 80,
       "weeks": 12
