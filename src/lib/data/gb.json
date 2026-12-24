@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-23",
-  "lastUpdated": "2026-12-23T13:04:26.077Z",
+  "weekDate": "2026-12-24",
+  "lastUpdated": "2026-12-24T13:09:06.083Z",
   "tracks": [
     {
       "rank": 1,
@@ -439,7 +439,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "7lmdpXsqkS4",
+      "ytMusicId": "I5WobqdDnbo",
       "streams": 1315323,
       "peak": 32,
       "weeks": 39
@@ -725,7 +725,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "JGoxL7GMG5k",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 994974,
       "peak": 26,
       "weeks": 10
@@ -791,7 +791,7 @@
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "ytMusicId": "CNmVV_BuHBI",
+      "ytMusicId": "",
       "streams": 922730,
       "peak": 15,
       "weeks": 266
@@ -1561,7 +1561,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "W7x6tkay2OA",
+      "ytMusicId": "sWaUtcf06VY",
       "streams": 640811,
       "peak": 32,
       "weeks": 9
@@ -1792,7 +1792,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "usb-CHJJVLM",
+      "ytMusicId": "TIlP3u4s6JQ",
       "streams": 598422,
       "peak": 95,
       "weeks": 4
@@ -1913,7 +1913,7 @@
       "title": "cigarette smoke",
       "artist": "Olivia Rodrigo",
       "spotifyId": "0e4u0sFRGxHL4U2iFBrUvZ",
-      "ytMusicId": "EkslxOZ3Dc8",
+      "ytMusicId": "ldmwAfO_jVs",
       "streams": 577354,
       "peak": 21,
       "weeks": 11
@@ -2001,7 +2001,7 @@
       "title": "Easy Lover (w/ Phil Collins)",
       "artist": "Philip Bailey",
       "spotifyId": "5LYJ631w9ps5h9tdvac7yP",
-      "ytMusicId": "88QVKw7SFJA",
+      "ytMusicId": "QtGpBIzxd5U",
       "streams": 562496,
       "peak": 149,
       "weeks": 8

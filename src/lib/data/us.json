@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-23",
-  "lastUpdated": "2026-12-23T13:03:34.756Z",
+  "weekDate": "2026-12-24",
+  "lastUpdated": "2026-12-24T13:08:15.086Z",
   "tracks": [
     {
       "rank": 1,
@@ -142,7 +142,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "7lmdpXsqkS4",
+      "ytMusicId": "I5WobqdDnbo",
       "streams": 7812928,
       "peak": 13,
       "weeks": 54
@@ -230,7 +230,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "JGoxL7GMG5k",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 6239198,
       "peak": 13,
       "weeks": 13
@@ -945,7 +945,7 @@
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "ytMusicId": "CNmVV_BuHBI",
+      "ytMusicId": "",
       "streams": 3167213,
       "peak": 13,
       "weeks": 148
@@ -1033,7 +1033,7 @@
       "title": "cigarette smoke",
       "artist": "Olivia Rodrigo",
       "spotifyId": "0e4u0sFRGxHL4U2iFBrUvZ",
-      "ytMusicId": "EkslxOZ3Dc8",
+      "ytMusicId": "ldmwAfO_jVs",
       "streams": 2972264,
       "peak": 16,
       "weeks": 18
@@ -1671,7 +1671,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "W7x6tkay2OA",
+      "ytMusicId": "sWaUtcf06VY",
       "streams": 2444131,
       "peak": 42,
       "weeks": 9
@@ -1759,7 +1759,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "usb-CHJJVLM",
+      "ytMusicId": "TIlP3u4s6JQ",
       "streams": 2399793,
       "peak": 126,
       "weeks": 3
@@ -1825,7 +1825,7 @@
       "title": "Flashing Lights (w/ Dwele)",
       "artist": "Kanye West",
       "spotifyId": "5TRPicyLGbAF2LGBFbHGvO",
-      "ytMusicId": "ZAz3rnLGthg",
+      "ytMusicId": "tpT7H7qIHIo",
       "streams": 2377215,
       "peak": 47,
       "weeks": 189

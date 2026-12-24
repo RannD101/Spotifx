@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-23",
-  "lastUpdated": "2026-12-23T13:02:10.316Z",
+  "weekDate": "2026-12-24",
+  "lastUpdated": "2026-12-24T13:06:43.534Z",
   "tracks": [
     {
       "rank": 1,
@@ -10,7 +10,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "bWvyCZIS5Xk",
+      "ytMusicId": "nrbb6u9tZyw",
       "streams": 0,
       "peak": 1,
       "weeks": 13
@@ -219,7 +219,7 @@
       "title": "Aarzu (w/ Khan, Madhurxo)",
       "artist": "Noor",
       "spotifyId": "0wHYuCTWPntEgWiUVED4wB",
-      "ytMusicId": "9lvaV_DklFI",
+      "ytMusicId": "slN2QlYr_-c",
       "streams": 0,
       "peak": 17,
       "weeks": 34
@@ -351,7 +351,7 @@
       "title": "Pavazha Malli (w/ Shruti Haasan, Vivek)",
       "artist": "Sai Abhyankkar",
       "spotifyId": "4yur1GSBfuS1VADyUYocqd",
-      "ytMusicId": "CvvsvZii2IQ",
+      "ytMusicId": "5Olm6geycS4",
       "streams": 0,
       "peak": 5,
       "weeks": 41
@@ -670,7 +670,7 @@
       "title": "Kabze (w/ Shiva Choudhary, Sihag Muzik)",
       "artist": "Bintu Pabra",
       "spotifyId": "4zJubmn8R2hYZuhR0CGBIr",
-      "ytMusicId": "33C6Nc3GP1M",
+      "ytMusicId": "jFOWuSFaw9s",
       "streams": 0,
       "peak": 57,
       "weeks": 22
@@ -846,7 +846,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "u86NQYJSFFA",
+      "ytMusicId": "HgV0p47apGs",
       "streams": 0,
       "peak": 7,
       "weeks": 53
@@ -1198,7 +1198,7 @@
       "title": "Bindaas (w/ Anirudh Ravichander, Super Subu)",
       "artist": "Deepthi Suresh",
       "spotifyId": "42XT1ZPONGnwbQsc4EPnoY",
-      "ytMusicId": "vW25e7ZlqVs",
+      "ytMusicId": "m4xMTll2QSA",
       "streams": 0,
       "peak": 45,
       "weeks": 9
@@ -1418,7 +1418,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "3_g2un5M350",
+      "ytMusicId": "x6ZJ6qHIv4M",
       "streams": 0,
       "peak": 12,
       "weeks": 281
@@ -2144,7 +2144,7 @@
       "title": "Ae Dil Hai Mushkil Title Track (From \"Ae Dil Hai Mushkil\") (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "1UWacd8x8tPPwmrPB1MoBI",
-      "ytMusicId": "",
+      "ytMusicId": "wx89ZdkwtS8",
       "streams": 0,
       "peak": 66,
       "weeks": 342
