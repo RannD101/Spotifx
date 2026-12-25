@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-24",
-  "lastUpdated": "2026-12-24T13:03:23.864Z",
+  "weekDate": "2026-12-25",
+  "lastUpdated": "2026-12-25T12:56:25.141Z",
   "tracks": [
     {
       "rank": 1,
@@ -76,7 +76,7 @@
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
       "spotifyId": "3nAp4IvdMPPWEH9uuXFFV5",
-      "ytMusicId": "thqw3zeTMII",
+      "ytMusicId": "IuaW6w3Mh4c",
       "streams": 29727359,
       "peak": 7,
       "weeks": 52
@@ -164,7 +164,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 24395661,
       "peak": 6,
       "weeks": 77
@@ -252,7 +252,7 @@
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
-      "ytMusicId": "Kwes1ERckHs",
+      "ytMusicId": "1Jp3XIqTR2w",
       "streams": 19496848,
       "peak": 23,
       "weeks": 8
@@ -307,7 +307,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 17881028,
       "peak": 4,
       "weeks": 39
@@ -373,7 +373,7 @@
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "ytMusicId": "",
+      "ytMusicId": "Dy_eP-mqWow",
       "streams": 16422961,
       "peak": 9,
       "weeks": 172
@@ -538,7 +538,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "I5WobqdDnbo",
+      "ytMusicId": "mKdG9Fixtbs",
       "streams": 14419249,
       "peak": 27,
       "weeks": 32
@@ -857,7 +857,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "x6ZJ6qHIv4M",
+      "ytMusicId": "xNKOrBA9Sp0",
       "streams": 12376411,
       "peak": 1,
       "weeks": 338
@@ -989,7 +989,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "ChMVPOrVd1s",
+      "ytMusicId": "Aa8DJJelUfs",
       "streams": 11512526,
       "peak": 19,
       "weeks": 57
@@ -1066,7 +1066,7 @@
       "title": "Alice",
       "artist": "GDEE",
       "spotifyId": "4VnWT9DFcirLS1w90neMmM",
-      "ytMusicId": "BpiOyAVFAPI",
+      "ytMusicId": "HwRSE_NGqH8",
       "streams": 11275836,
       "peak": 97,
       "weeks": 2
@@ -1088,7 +1088,7 @@
       "title": "Alfaaz (w/ Zain Zohaib)",
       "artist": "Hamza Malik",
       "spotifyId": "0tW2gwaRzFQQrgr2UCO56G",
-      "ytMusicId": "nrbb6u9tZyw",
+      "ytMusicId": "j7jBkFHHj1A",
       "streams": 11213771,
       "peak": 37,
       "weeks": 11
@@ -1099,7 +1099,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "dsftmmr099o",
       "streams": 11165284,
       "peak": 25,
       "weeks": 10
@@ -1462,7 +1462,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "9iAs7ockT38",
+      "ytMusicId": "7TDeBi34OtE",
       "streams": 9943893,
       "peak": 73,
       "weeks": 142
@@ -1484,7 +1484,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "P_dI6fVZwd0",
+      "ytMusicId": "7Ux2h2H313U",
       "streams": 9864385,
       "peak": 23,
       "weeks": 39
@@ -1627,7 +1627,7 @@
       "title": "On The Floor (w/ Pitbull)",
       "artist": "Jennifer Lopez",
       "spotifyId": "3C0nOe05EIt1390bVABLyN",
-      "ytMusicId": "KIpUY1bWOYI",
+      "ytMusicId": "cz7u97Zrfbo",
       "streams": 9481369,
       "peak": 25,
       "weeks": 30
@@ -1715,7 +1715,7 @@
       "title": "In the End",
       "artist": "Linkin Park",
       "spotifyId": "60a0Rd6pjrkxjPbaKzXjfq",
-      "ytMusicId": "BLZWkjBXfN8",
+      "ytMusicId": "Un8Uv1psMOI",
       "streams": 9252416,
       "peak": 22,
       "weeks": 174
@@ -1770,7 +1770,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 9094185,
       "peak": 47,
       "weeks": 31
@@ -1968,7 +1968,7 @@
       "title": "Beat It",
       "artist": "Michael Jackson",
       "spotifyId": "3BovdzfaX4jb5KFQwoPfAw",
-      "ytMusicId": "kOn-HdEg6AQ",
+      "ytMusicId": "WlTlUseVt7E",
       "streams": 8852726,
       "peak": 5,
       "weeks": 37

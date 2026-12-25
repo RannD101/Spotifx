@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-24",
-  "lastUpdated": "2026-12-24T13:08:15.086Z",
+  "weekDate": "2026-12-25",
+  "lastUpdated": "2026-12-25T13:01:09.399Z",
   "tracks": [
     {
       "rank": 1,
@@ -87,7 +87,7 @@
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
       "spotifyId": "3nAp4IvdMPPWEH9uuXFFV5",
-      "ytMusicId": "thqw3zeTMII",
+      "ytMusicId": "IuaW6w3Mh4c",
       "streams": 9660923,
       "peak": 7,
       "weeks": 55
@@ -98,7 +98,7 @@
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
-      "ytMusicId": "Kwes1ERckHs",
+      "ytMusicId": "1Jp3XIqTR2w",
       "streams": 9490084,
       "peak": 9,
       "weeks": 13
@@ -142,7 +142,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "I5WobqdDnbo",
+      "ytMusicId": "mKdG9Fixtbs",
       "streams": 7812928,
       "peak": 13,
       "weeks": 54
@@ -175,7 +175,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 7347174,
       "peak": 7,
       "weeks": 86
@@ -230,7 +230,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "dsftmmr099o",
       "streams": 6239198,
       "peak": 13,
       "weeks": 13
@@ -263,7 +263,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "P_dI6fVZwd0",
+      "ytMusicId": "7Ux2h2H313U",
       "streams": 6097552,
       "peak": 5,
       "weeks": 65
@@ -505,7 +505,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "ChMVPOrVd1s",
+      "ytMusicId": "Aa8DJJelUfs",
       "streams": 4699176,
       "peak": 9,
       "weeks": 63
@@ -901,7 +901,7 @@
       "title": "(There's No Place Like) Home for the Holidays - 1959 Version",
       "artist": "Perry Como",
       "spotifyId": "0hvN2v6fAcB6xWyW7UaooA",
-      "ytMusicId": "Qt5mbHEYk0k",
+      "ytMusicId": "0c08JJVoBVs",
       "streams": 3252158,
       "peak": 56,
       "weeks": 25
@@ -945,7 +945,7 @@
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "ytMusicId": "",
+      "ytMusicId": "Dy_eP-mqWow",
       "streams": 3167213,
       "peak": 13,
       "weeks": 148
@@ -1132,7 +1132,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 2809350,
       "peak": 64,
       "weeks": 20
@@ -1330,7 +1330,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 2673159,
       "peak": 35,
       "weeks": 38
@@ -1451,7 +1451,7 @@
       "title": "Hold On, We're Going Home (w/ Majid Jordan)",
       "artist": "Drake",
       "spotifyId": "6jdOi5U5LBzQrc4c1VT983",
-      "ytMusicId": "KnkDL9lkbX8",
+      "ytMusicId": "sbLqX7cUKoM",
       "streams": 2612175,
       "peak": 1,
       "weeks": 119
@@ -1473,7 +1473,7 @@
       "title": "Caroling, Caroling - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "2wshKBjqHNQrGDU6uFwcJM",
-      "ytMusicId": "qGqSq4Ii5YY",
+      "ytMusicId": "iWHaalMkYTk",
       "streams": 2599039,
       "peak": 134,
       "weeks": 1
@@ -1671,7 +1671,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "sWaUtcf06VY",
+      "ytMusicId": "W7x6tkay2OA",
       "streams": 2444131,
       "peak": 42,
       "weeks": 9
@@ -1759,7 +1759,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "TIlP3u4s6JQ",
+      "ytMusicId": "usb-CHJJVLM",
       "streams": 2399793,
       "peak": 126,
       "weeks": 3
@@ -1770,7 +1770,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "9iAs7ockT38",
+      "ytMusicId": "7TDeBi34OtE",
       "streams": 2399278,
       "peak": 60,
       "weeks": 123
@@ -1825,7 +1825,7 @@
       "title": "Flashing Lights (w/ Dwele)",
       "artist": "Kanye West",
       "spotifyId": "5TRPicyLGbAF2LGBFbHGvO",
-      "ytMusicId": "tpT7H7qIHIo",
+      "ytMusicId": "ZAz3rnLGthg",
       "streams": 2377215,
       "peak": 47,
       "weeks": 189
@@ -2155,7 +2155,7 @@
       "title": "Cool Yule (w/ The Commanders)",
       "artist": "Louis Armstrong",
       "spotifyId": "33GkcZ89Aj254FaJoFwCl9",
-      "ytMusicId": "HCEijqXJC9Y",
+      "ytMusicId": "p8xpCYNJcZU",
       "streams": 2249677,
       "peak": 80,
       "weeks": 12

@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-24",
-  "lastUpdated": "2026-12-24T13:09:06.083Z",
+  "weekDate": "2026-12-25",
+  "lastUpdated": "2026-12-25T13:02:02.475Z",
   "tracks": [
     {
       "rank": 1,
@@ -54,7 +54,7 @@
       "title": "Underneath the Tree",
       "artist": "Kelly Clarkson",
       "spotifyId": "3nAp4IvdMPPWEH9uuXFFV5",
-      "ytMusicId": "thqw3zeTMII",
+      "ytMusicId": "IuaW6w3Mh4c",
       "streams": 3489921,
       "peak": 3,
       "weeks": 69
@@ -252,7 +252,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 2288722,
       "peak": 3,
       "weeks": 88
@@ -274,7 +274,7 @@
       "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "1fzIMn5fBCUIQuSYqc7VCw",
-      "ytMusicId": "Kwes1ERckHs",
+      "ytMusicId": "1Jp3XIqTR2w",
       "streams": 1995366,
       "peak": 25,
       "weeks": 13
@@ -439,7 +439,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "I5WobqdDnbo",
+      "ytMusicId": "mKdG9Fixtbs",
       "streams": 1315323,
       "peak": 32,
       "weeks": 39
@@ -538,7 +538,7 @@
       "title": "Run Away With Me",
       "artist": "Carly Rae Jepsen",
       "spotifyId": "5e0vgBWfwToyphURwynSXa",
-      "ytMusicId": "N7aq7xxvm78",
+      "ytMusicId": "kXTLR1sYUIo",
       "streams": 1174094,
       "peak": 30,
       "weeks": 14
@@ -725,7 +725,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "dsftmmr099o",
       "streams": 994974,
       "peak": 26,
       "weeks": 10
@@ -791,7 +791,7 @@
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
-      "ytMusicId": "",
+      "ytMusicId": "Dy_eP-mqWow",
       "streams": 922730,
       "peak": 15,
       "weeks": 266
@@ -868,7 +868,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "ChMVPOrVd1s",
+      "ytMusicId": "Aa8DJJelUfs",
       "streams": 893655,
       "peak": 20,
       "weeks": 58
@@ -1066,7 +1066,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 804593,
       "peak": 45,
       "weeks": 44
@@ -1407,7 +1407,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 672734,
       "peak": 41,
       "weeks": 38
@@ -1561,7 +1561,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "sWaUtcf06VY",
+      "ytMusicId": "W7x6tkay2OA",
       "streams": 640811,
       "peak": 32,
       "weeks": 9
@@ -1792,7 +1792,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "TIlP3u4s6JQ",
+      "ytMusicId": "usb-CHJJVLM",
       "streams": 598422,
       "peak": 95,
       "weeks": 4
@@ -2001,7 +2001,7 @@
       "title": "Easy Lover (w/ Phil Collins)",
       "artist": "Philip Bailey",
       "spotifyId": "5LYJ631w9ps5h9tdvac7yP",
-      "ytMusicId": "QtGpBIzxd5U",
+      "ytMusicId": "88QVKw7SFJA",
       "streams": 562496,
       "peak": 149,
       "weeks": 8
@@ -2034,7 +2034,7 @@
       "title": "Naive",
       "artist": "The Kooks",
       "spotifyId": "7BHPGtpuuWWsvE7cCaMuEU",
-      "ytMusicId": "4tyLvtzMwwE",
+      "ytMusicId": "mjaDHD1E8Bs",
       "streams": 560669,
       "peak": 45,
       "weeks": 516
@@ -2067,7 +2067,7 @@
       "title": "Un-thinkable (I'm Ready) (w/ Drake)",
       "artist": "Alicia Keys",
       "spotifyId": "4o4wEDRqotccDTXiQ7TORu",
-      "ytMusicId": "vHLZdxaT3jI",
+      "ytMusicId": "sLF-OnxdiDU",
       "streams": 554690,
       "peak": 169,
       "weeks": 8
@@ -2188,7 +2188,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "9iAs7ockT38",
+      "ytMusicId": "7TDeBi34OtE",
       "streams": 541427,
       "peak": 103,
       "weeks": 162
