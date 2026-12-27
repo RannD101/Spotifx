@@ -1,8 +1,8 @@
 {
   "country": "gb",
   "countryName": "United Kingdom",
-  "weekDate": "2026-12-26",
-  "lastUpdated": "2026-12-26T12:20:21.892Z",
+  "weekDate": "2026-12-27",
+  "lastUpdated": "2026-12-27T12:34:06.814Z",
   "tracks": [
     {
       "rank": 1,
@@ -593,7 +593,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "w7mz91nTF40",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 1509765,
       "peak": 26,
       "weeks": 11
@@ -670,7 +670,7 @@
       "title": "Jingle Bells - Remastered 1999",
       "artist": "Frank Sinatra",
       "spotifyId": "4HEOgBHRCExyYVeTyrXsnL",
-      "ytMusicId": "-aQw3DoGuqs",
+      "ytMusicId": "8aW5n_dV8VY",
       "streams": 1412040,
       "peak": 47,
       "weeks": 23
@@ -933,7 +933,7 @@
       "change": "+64",
       "title": "Christmas Time (Don't Let the Bells End)",
       "artist": "The Darkness",
-      "spotifyId": "46w8k81V0eSBx64XuVHxT2",
+      "spotifyId": "6CFaXCTcip2BhzKetDKR6b",
       "ytMusicId": "DlQAzhcBzmY",
       "streams": 1065519,
       "peak": 85,
@@ -1407,7 +1407,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "P_dI6fVZwd0",
+      "ytMusicId": "6H97-SBYaZA",
       "streams": 724359,
       "peak": 32,
       "weeks": 32
@@ -1440,7 +1440,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "ZD3r5yYKg0U",
+      "ytMusicId": "_36q_36qyDk",
       "streams": 713657,
       "peak": 131,
       "weeks": 1
@@ -1528,7 +1528,7 @@
       "title": "White Christmas (duet with Shania Twain) (w/ Shania Twain)",
       "artist": "Michael Bublé",
       "spotifyId": "2gbCG4Rt9984UZ7Tc0dIFd",
-      "ytMusicId": "qhMS8ij1fsg",
+      "ytMusicId": "Upx15Gpv5NM",
       "streams": 675618,
       "peak": 21,
       "weeks": 37
@@ -1583,7 +1583,7 @@
       "title": "Merry Christmas Darling - Spotify Singles Holiday",
       "artist": "NIKI",
       "spotifyId": "4ukTFyAEnLtqAYC1uw57aD",
-      "ytMusicId": "PB5c-KmxqQw",
+      "ytMusicId": "c5S2ae4YVmA",
       "streams": 661839,
       "peak": 144,
       "weeks": 1
@@ -1737,7 +1737,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 632050,
       "peak": 41,
       "weeks": 39
@@ -2166,7 +2166,7 @@
       "title": "Billie Jean",
       "artist": "Michael Jackson",
       "spotifyId": "7J1uxwnxfQLu4APicE5Rnj",
-      "ytMusicId": "Kr4EQDVETuA",
+      "ytMusicId": "7CTJcHjkq0E",
       "streams": 567141,
       "peak": 4,
       "weeks": 79

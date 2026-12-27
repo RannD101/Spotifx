@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-26",
-  "lastUpdated": "2026-12-26T12:15:03.583Z",
+  "weekDate": "2026-12-27",
+  "lastUpdated": "2026-12-27T12:28:50.575Z",
   "tracks": [
     {
       "rank": 1,
@@ -483,7 +483,7 @@
       "title": "Jingle Bells - Remastered 1999",
       "artist": "Frank Sinatra",
       "spotifyId": "4HEOgBHRCExyYVeTyrXsnL",
-      "ytMusicId": "-aQw3DoGuqs",
+      "ytMusicId": "8aW5n_dV8VY",
       "streams": 17515402,
       "peak": 38,
       "weeks": 25
@@ -560,7 +560,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "w7mz91nTF40",
+      "ytMusicId": "4pckTiyVTcI",
       "streams": 16843906,
       "peak": 25,
       "weeks": 11
@@ -593,7 +593,7 @@
       "title": "The One That Got Away",
       "artist": "Katy Perry",
       "spotifyId": "2009X8GyWTqyxIdzAEYW6N",
-      "ytMusicId": "64wxAbbWNag",
+      "ytMusicId": "7ZFINqss5pM",
       "streams": 16570291,
       "peak": 4,
       "weeks": 40
@@ -813,7 +813,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "P_dI6fVZwd0",
+      "ytMusicId": "6H97-SBYaZA",
       "streams": 14707825,
       "peak": 23,
       "weeks": 40
@@ -1297,7 +1297,7 @@
       "title": "Billie Jean",
       "artist": "Michael Jackson",
       "spotifyId": "7J1uxwnxfQLu4APicE5Rnj",
-      "ytMusicId": "Kr4EQDVETuA",
+      "ytMusicId": "7CTJcHjkq0E",
       "streams": 11561818,
       "peak": 1,
       "weeks": 83
@@ -1473,7 +1473,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 10459367,
       "peak": 73,
       "weeks": 143
@@ -1726,7 +1726,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "ZD3r5yYKg0U",
+      "ytMusicId": "_36q_36qyDk",
       "streams": 9640455,
       "peak": 157,
       "weeks": 1
@@ -2034,7 +2034,7 @@
       "title": "Beat It",
       "artist": "Michael Jackson",
       "spotifyId": "3BovdzfaX4jb5KFQwoPfAw",
-      "ytMusicId": "kOn-HdEg6AQ",
+      "ytMusicId": "WlTlUseVt7E",
       "streams": 8866362,
       "peak": 5,
       "weeks": 38
