@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-27",
-  "lastUpdated": "2026-12-27T12:28:50.575Z",
+  "weekDate": "2026-12-28",
+  "lastUpdated": "2026-12-28T15:18:12.645Z",
   "tracks": [
     {
       "rank": 1,
@@ -109,7 +109,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "tZmY4L4cfus",
+      "ytMusicId": "OPolq3CdquI",
       "streams": 40826004,
       "peak": 6,
       "weeks": 51
@@ -230,7 +230,7 @@
       "title": "BbY WOW (w/ Judeline, rusowsky)",
       "artist": "KAROL G",
       "spotifyId": "3h5T5JypYU7huFiVYhv1dr",
-      "ytMusicId": "ljAH6jNaApU",
+      "ytMusicId": "01nxUxG6bUM",
       "streams": 26520877,
       "peak": 1,
       "weeks": 19
@@ -351,7 +351,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "xfGuCm74xAI",
+      "ytMusicId": "BciS5krYL80",
       "streams": 21785542,
       "peak": 26,
       "weeks": 17
@@ -417,7 +417,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "ChMVPOrVd1s",
+      "ytMusicId": "-O9IkB8NTaE",
       "streams": 20080395,
       "peak": 19,
       "weeks": 58
@@ -483,7 +483,7 @@
       "title": "Jingle Bells - Remastered 1999",
       "artist": "Frank Sinatra",
       "spotifyId": "4HEOgBHRCExyYVeTyrXsnL",
-      "ytMusicId": "8aW5n_dV8VY",
+      "ytMusicId": "-aQw3DoGuqs",
       "streams": 17515402,
       "peak": 38,
       "weeks": 25
@@ -538,7 +538,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "aWkPBCF8rFU",
+      "ytMusicId": "MaZ5UJWTw7A",
       "streams": 16920562,
       "peak": 1,
       "weeks": 42
@@ -560,7 +560,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "JGoxL7GMG5k",
       "streams": 16843906,
       "peak": 25,
       "weeks": 11
@@ -769,7 +769,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 15103899,
       "peak": 47,
       "weeks": 32
@@ -813,7 +813,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "6H97-SBYaZA",
+      "ytMusicId": "P_dI6fVZwd0",
       "streams": 14707825,
       "peak": 23,
       "weeks": 40
@@ -835,7 +835,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "iPi9PSU589k",
+      "ytMusicId": "K2RteMufI2o",
       "streams": 14589121,
       "peak": 71,
       "weeks": 10
@@ -1121,7 +1121,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "Dyd1WZubfgE",
+      "ytMusicId": "ZnTmn_bp4D8",
       "streams": 12557550,
       "peak": 102,
       "weeks": 1
@@ -1297,7 +1297,7 @@
       "title": "Billie Jean",
       "artist": "Michael Jackson",
       "spotifyId": "7J1uxwnxfQLu4APicE5Rnj",
-      "ytMusicId": "7CTJcHjkq0E",
+      "ytMusicId": "Kr4EQDVETuA",
       "streams": 11561818,
       "peak": 1,
       "weeks": 83
@@ -1605,7 +1605,7 @@
       "title": "Dai Dai (w/ Burna Boy)",
       "artist": "Shakira",
       "spotifyId": "0kosUz0jePvjiz4ctmR6wL",
-      "ytMusicId": "lFQdcPTTzSg",
+      "ytMusicId": "92L6abmW-_0",
       "streams": 9920223,
       "peak": 1,
       "weeks": 31
@@ -1781,7 +1781,7 @@
       "title": "What Christmas Means to Me (w/ Stevie Wonder)",
       "artist": "John Legend",
       "spotifyId": "4hnzXzE7JiU5QAZFF9OUsI",
-      "ytMusicId": "usb-CHJJVLM",
+      "ytMusicId": "TIlP3u4s6JQ",
       "streams": 9503066,
       "peak": 162,
       "weeks": 2
@@ -1847,7 +1847,7 @@
       "title": "On The Floor (w/ Pitbull)",
       "artist": "Jennifer Lopez",
       "spotifyId": "3C0nOe05EIt1390bVABLyN",
-      "ytMusicId": "KIpUY1bWOYI",
+      "ytMusicId": "9lybsz-7TFM",
       "streams": 9255953,
       "peak": 25,
       "weeks": 31
@@ -1913,7 +1913,7 @@
       "title": "Let Me Love You (w/ Justin Bieber)",
       "artist": "DJ Snake",
       "spotifyId": "4pdPtRcBmOSQDlJ3Fk945m",
-      "ytMusicId": "rJ0D1GbDq1Q",
+      "ytMusicId": "qyqcKQ3pwu4",
       "streams": 9075805,
       "peak": 2,
       "weeks": 157
@@ -2177,7 +2177,7 @@
       "title": "Umbrella (w/ JAŸ-Z)",
       "artist": "Rihanna",
       "spotifyId": "2yPoXCs7BSIUrucMdK5PzV",
-      "ytMusicId": "xXD5tltX9Pg",
+      "ytMusicId": "xv4aMLX3-qo",
       "streams": 8600389,
       "peak": 59,
       "weeks": 33

@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-27",
-  "lastUpdated": "2026-12-27T12:31:58.384Z",
+  "weekDate": "2026-12-28",
+  "lastUpdated": "2026-12-28T15:21:33.577Z",
   "tracks": [
     {
       "rank": 1,
@@ -54,7 +54,7 @@
       "title": "Barsaat (w/ Roni)",
       "artist": "Banjaare",
       "spotifyId": "0DpUQ3mpAGy3bYsEKVy6t5",
-      "ytMusicId": "G7M-8i0hIB8",
+      "ytMusicId": "-mHKbtwxPkQ",
       "streams": 0,
       "peak": 1,
       "weeks": 21
@@ -285,7 +285,7 @@
       "title": "Barbaad (From \"Saiyaara\") (w/ Jubin Nautiyal)",
       "artist": "The Rish",
       "spotifyId": "7Csa4PStpuYIfUqNMKQ4V8",
-      "ytMusicId": "ckpA69ELz-s",
+      "ytMusicId": "H8-yZ6kVLog",
       "streams": 0,
       "peak": 5,
       "weeks": 75
@@ -362,7 +362,7 @@
       "title": "Tu Thodi Der Aur Thehar Ja (w/ Farhan Saeed, Kumaar)",
       "artist": "Shreya Ghoshal",
       "spotifyId": "2Rz2F6KoLH6TtbX4TZ2qcP",
-      "ytMusicId": "xuBwv7yyjR8",
+      "ytMusicId": "UhYYsdOgwKo",
       "streams": 0,
       "peak": 10,
       "weeks": 26
@@ -505,7 +505,7 @@
       "title": "Teri Meri Kahaani (w/ Manoj Yadav, Arijit Singh)",
       "artist": "Palak Muchhal",
       "spotifyId": "0zQfcBB4obvYUrUNITmyyf",
-      "ytMusicId": "TiP72S9tf7o",
+      "ytMusicId": "t8PWGjYq6sg",
       "streams": 0,
       "peak": 46,
       "weeks": 34
@@ -560,7 +560,7 @@
       "title": "Apna Bana Le (w/ Arijit Singh, Amitabh Bhattacharya)",
       "artist": "Sachin-Jigar",
       "spotifyId": "1hA697u7e1jX2XM8sWA6Uy",
-      "ytMusicId": "YALvuUpY_b0",
+      "ytMusicId": "5gA2U06auWw",
       "streams": 0,
       "peak": 1,
       "weeks": 164
@@ -604,7 +604,7 @@
       "title": "For A Reason (w/ Ikky)",
       "artist": "Karan Aujla",
       "spotifyId": "0cYohCh24y1aMjJmcS9RBl",
-      "ytMusicId": "cWIGUPQqnSk",
+      "ytMusicId": "BdZE2ab9vrU",
       "streams": 0,
       "peak": 2,
       "weeks": 70
@@ -769,7 +769,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "u86NQYJSFFA",
+      "ytMusicId": "w2z-p0p41BM",
       "streams": 0,
       "peak": 7,
       "weeks": 54
@@ -1011,7 +1011,7 @@
       "title": "Kaho Na Kaho (w/ Amir Jamal)",
       "artist": "Anu Malik",
       "spotifyId": "3zH1P7gc5petyL0sYCF67K",
-      "ytMusicId": "u4TM5c-rN68",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 59,
       "weeks": 36
@@ -1055,7 +1055,7 @@
       "title": "California Love (w/ Gur Sidhu)",
       "artist": "Cheema Y",
       "spotifyId": "610keNiNVTIkYD0CqeSerg",
-      "ytMusicId": "eD8lmkBCma4",
+      "ytMusicId": "udPgsYA6uaQ",
       "streams": 0,
       "peak": 27,
       "weeks": 138
@@ -1165,7 +1165,7 @@
       "title": "Paaro",
       "artist": "Aditya Rikhari",
       "spotifyId": "0hFkx6EoIRvNmEVXQIIJtk",
-      "ytMusicId": "gZ0vHQKfNH8",
+      "ytMusicId": "",
       "streams": 0,
       "peak": 25,
       "weeks": 92
@@ -1627,7 +1627,7 @@
       "title": "Sanam Re (w/ Arijit Singh)",
       "artist": "Mithoon",
       "spotifyId": "0CVfovmUv7BnemOyTtOcbL",
-      "ytMusicId": "1vVGjAonhEA",
+      "ytMusicId": "4wbdPFvJ3ew",
       "streams": 0,
       "peak": 131,
       "weeks": 31
@@ -1935,7 +1935,7 @@
       "title": "Tera Chehra (w/ Arijit Singh)",
       "artist": "Himesh Reshammiya",
       "spotifyId": "0fU73va0bnroitbOzudBU4",
-      "ytMusicId": "VMmLBjcEXrM",
+      "ytMusicId": "OTMlipnqMyA",
       "streams": 0,
       "peak": 68,
       "weeks": 58
@@ -1968,7 +1968,7 @@
       "title": "Brownie (w/ Gur Sidhu)",
       "artist": "Cheema Y",
       "spotifyId": "1djJFQIyEs1IZZZziKQFdW",
-      "ytMusicId": "6y9_c5Qavhs",
+      "ytMusicId": "iBUnDct2YGw",
       "streams": 0,
       "peak": 62,
       "weeks": 4
