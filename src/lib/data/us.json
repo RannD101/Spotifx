@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-29",
-  "lastUpdated": "2026-12-29T14:26:57.853Z",
+  "weekDate": "2026-12-30",
+  "lastUpdated": "2026-12-30T13:36:22.016Z",
   "tracks": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "KyIiEl8mCIg",
+      "ytMusicId": "Qe1Bj7qIang",
       "streams": 18567760,
       "peak": 2,
       "weeks": 82
@@ -109,7 +109,7 @@
       "title": "Christmas (Baby Please Come Home)",
       "artist": "Darlene Love",
       "spotifyId": "47ohYW8e7dxCYn9qbUMBCI",
-      "ytMusicId": "UEljJXqvPp4",
+      "ytMusicId": "by-6gww-DHE",
       "streams": 12997573,
       "peak": 10,
       "weeks": 45
@@ -120,7 +120,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow!",
       "artist": "Dean Martin",
       "spotifyId": "2uFaJJtFpPDc5Pa95XzTvg",
-      "ytMusicId": "zCB7dQlwknM",
+      "ytMusicId": "tZmY4L4cfus",
       "streams": 12726530,
       "peak": 5,
       "weeks": 57
@@ -131,7 +131,7 @@
       "title": "Feliz Navidad",
       "artist": "José Feliciano",
       "spotifyId": "3qCeq0rWK67SoBDgFd2sId",
-      "ytMusicId": "HZOVdSI03XE",
+      "ytMusicId": "jj-oTtHTwVY",
       "streams": 12537432,
       "peak": 8,
       "weeks": 55
@@ -164,7 +164,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "Wv7sZ-mvA5g",
+      "ytMusicId": "dOLozHKy_oU",
       "streams": 10722928,
       "peak": 13,
       "weeks": 55
@@ -208,7 +208,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "BciS5krYL80",
+      "ytMusicId": "5LUfDEATQHM",
       "streams": 9157587,
       "peak": 17,
       "weeks": 30
@@ -219,7 +219,7 @@
       "title": "Deck The Hall - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "0gEB9vrVVCyXInp9BTY5Bf",
-      "ytMusicId": "3hJ-hTezK3k",
+      "ytMusicId": "VDca6wJ26zU",
       "streams": 8908741,
       "peak": 20,
       "weeks": 5
@@ -252,7 +252,7 @@
       "title": "A Holly Jolly Christmas - Single Version",
       "artist": "Burl Ives",
       "spotifyId": "77khP2fIVhSW23NwxrRluh",
-      "ytMusicId": "XQl76YSyPMw",
+      "ytMusicId": "P_dI6fVZwd0",
       "streams": 8229360,
       "peak": 5,
       "weeks": 66
@@ -263,7 +263,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "D0WwjWdzV_I",
+      "ytMusicId": "8gWHlHWIaRQ",
       "streams": 8223983,
       "peak": 24,
       "weeks": 33
@@ -329,7 +329,7 @@
       "title": "Christmas Time Is Here - Vocal / Remastered 2026",
       "artist": "Vince Guaraldi Trio",
       "spotifyId": "7blMiCmiTPxpFuJVHWfCi8",
-      "ytMusicId": "2TfWo3GsIII",
+      "ytMusicId": "pOz5wfCnEMw",
       "streams": 7423223,
       "peak": 30,
       "weeks": 5
@@ -362,7 +362,7 @@
       "title": "This Christmas",
       "artist": "Donny Hathaway",
       "spotifyId": "7MSYSOobsombc1mbDWFxtD",
-      "ytMusicId": "VcMWUArO8ak",
+      "ytMusicId": "pzDmt3n1beI",
       "streams": 7226400,
       "peak": 33,
       "weeks": 32
@@ -384,7 +384,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "o1oe9Yclbvs",
+      "ytMusicId": "U6kRYKvWF1E",
       "streams": 6958009,
       "peak": 35,
       "weeks": 40
@@ -395,7 +395,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "-O9IkB8NTaE",
+      "ytMusicId": "ChMVPOrVd1s",
       "streams": 6944157,
       "peak": 9,
       "weeks": 64
@@ -615,7 +615,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "EENrbo-Zvs8",
+      "ytMusicId": "ZD3r5yYKg0U",
       "streams": 4837399,
       "peak": 56,
       "weeks": 4
@@ -703,7 +703,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "HWq6CDIs_hA",
+      "ytMusicId": "DL0E1vBf3PQ",
       "streams": 4550121,
       "peak": 64,
       "weeks": 4
@@ -857,7 +857,7 @@
       "title": "BbY WOW (w/ Judeline, rusowsky)",
       "artist": "KAROL G",
       "spotifyId": "3h5T5JypYU7huFiVYhv1dr",
-      "ytMusicId": "01nxUxG6bUM",
+      "ytMusicId": "ljAH6jNaApU",
       "streams": 3996828,
       "peak": 2,
       "weeks": 19
@@ -1044,7 +1044,7 @@
       "title": "Have Yourself A Merry Little Christmas",
       "artist": "Judy Garland",
       "spotifyId": "030mot3ZKR3oskfMsqDB2R",
-      "ytMusicId": "1qhBm5MoVLc",
+      "ytMusicId": "5sy6ogvtszI",
       "streams": 3293502,
       "peak": 58,
       "weeks": 26
@@ -1055,7 +1055,7 @@
       "title": "Caroling, Caroling - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "2wshKBjqHNQrGDU6uFwcJM",
-      "ytMusicId": "qGqSq4Ii5YY",
+      "ytMusicId": "Ph1X6-eIuNM",
       "streams": 3266594,
       "peak": 96,
       "weeks": 2
@@ -1099,7 +1099,7 @@
       "title": "Cool Yule (w/ The Commanders)",
       "artist": "Louis Armstrong",
       "spotifyId": "33GkcZ89Aj254FaJoFwCl9",
-      "ytMusicId": "l1rTipXmSl8",
+      "ytMusicId": "MUE9l0mw2eg",
       "streams": 3202638,
       "peak": 80,
       "weeks": 13
@@ -1110,7 +1110,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "2M7ZGGN07_0",
+      "ytMusicId": "u3SMiA8zbtk",
       "streams": 3190591,
       "peak": 42,
       "weeks": 10
@@ -1121,7 +1121,7 @@
       "title": "Baby It's Cold Outside (duet with Michael Bublé) (w/ Michael Bublé)",
       "artist": "Idina Menzel",
       "spotifyId": "0Ie5uiv54KgCr7P4sYDTHl",
-      "ytMusicId": "rJYl5W9MiRg",
+      "ytMusicId": "IJpeLGzJBGo",
       "streams": 3181870,
       "peak": 73,
       "weeks": 16
@@ -1132,7 +1132,7 @@
       "title": "You're A Mean One, Mr. Grinch (w/ Boris Karloff)",
       "artist": "Thurl Ravenscroft",
       "spotifyId": "4qP2V09IpTct5A1ZSnr1zh",
-      "ytMusicId": "cGSneujgGT8",
+      "ytMusicId": "c73TDM_YAyA",
       "streams": 3132402,
       "peak": 99,
       "weeks": 7
@@ -1187,7 +1187,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Elvis Presley",
       "spotifyId": "7n7VsX3sv66znBwA8b5uhp",
-      "ytMusicId": "oNwG28tZDsg",
+      "ytMusicId": "MKSdxDAg8Tw",
       "streams": 3106446,
       "peak": 72,
       "weeks": 16
@@ -1341,7 +1341,7 @@
       "title": "Mistletoe And Holly - Remastered 1999",
       "artist": "Frank Sinatra",
       "spotifyId": "7faDzZnZYqTyYThx2sbHVQ",
-      "ytMusicId": "T96kf0ehIPw",
+      "ytMusicId": "3_mL5nfovYI",
       "streams": 2865839,
       "peak": 61,
       "weeks": 30
@@ -1363,7 +1363,7 @@
       "title": "White Christmas (w/ Ben E. King)",
       "artist": "The Drifters",
       "spotifyId": "3SxuHxO0Hpq4QiaV4VhBNG",
-      "ytMusicId": "DRNNGHHHxnA",
+      "ytMusicId": "bQ6LIS6m8qE",
       "streams": 2814231,
       "peak": 124,
       "weeks": 1
@@ -1396,7 +1396,7 @@
       "title": "Sleigh Ride",
       "artist": "Ella Fitzgerald",
       "spotifyId": "4ukUoXLuFzMixyZyabSGc4",
-      "ytMusicId": "r7EoyMJASAQ",
+      "ytMusicId": "oH4WG1x_KR8",
       "streams": 2774853,
       "peak": 58,
       "weeks": 16
@@ -1429,7 +1429,7 @@
       "title": "Leave You Alone (w/ Ne-Yo)",
       "artist": "Jeezy",
       "spotifyId": "5GOqOUVv7vk0jWDdNToHtA",
-      "ytMusicId": "0tOqw2lcI8k",
+      "ytMusicId": "NkXVYoioiqI",
       "streams": 2755779,
       "peak": 65,
       "weeks": 9
@@ -1528,7 +1528,7 @@
       "title": "It's Beginning To Look Like Christmas",
       "artist": "Bing Crosby",
       "spotifyId": "44mYhOVgerj2qPjkGDVA6n",
-      "ytMusicId": "MDGHh4pSCJs",
+      "ytMusicId": "Koz5ofCptJw",
       "streams": 2637157,
       "peak": 113,
       "weeks": 4
@@ -1726,7 +1726,7 @@
       "title": "I'll Be Home For Christmas - Single Version",
       "artist": "Bing Crosby",
       "spotifyId": "1fjOitI0vZ41P63p1MQLcc",
-      "ytMusicId": "FBpL5X9nRQo",
+      "ytMusicId": "MgaynmY4BNM",
       "streams": 2522374,
       "peak": 143,
       "weeks": 6
@@ -1814,7 +1814,7 @@
       "title": "Rudolph the Red-Nosed Reindeer",
       "artist": "Gene Autry",
       "spotifyId": "1dtIaSlyrLI04sqYa8nLyN",
-      "ytMusicId": "r1jZPli1-Qg",
+      "ytMusicId": "ZijPRe-L_WQ",
       "streams": 2463700,
       "peak": 157,
       "weeks": 6
@@ -1880,7 +1880,7 @@
       "title": "Power Trip (w/ Miguel)",
       "artist": "J. Cole",
       "spotifyId": "2uwnP6tZVVmTovzX5ELooy",
-      "ytMusicId": "oOpphKu89ps",
+      "ytMusicId": "T3bbIN_hNQ4",
       "streams": 2433337,
       "peak": 9,
       "weeks": 61
@@ -1913,7 +1913,7 @@
       "title": "Here We Come a-Caroling / We Wish You a Merry Christmas",
       "artist": "Perry Como",
       "spotifyId": "4LUAIXN6bpnEVaJZOLfuDt",
-      "ytMusicId": "Z1ZkdN6yunQ",
+      "ytMusicId": "75B87NlZRKk",
       "streams": 2412573,
       "peak": 174,
       "weeks": 2
@@ -1924,7 +1924,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "9iAs7ockT38",
+      "ytMusicId": "7TDeBi34OtE",
       "streams": 2411350,
       "peak": 60,
       "weeks": 124
@@ -1968,7 +1968,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "MaZ5UJWTw7A",
+      "ytMusicId": "aWkPBCF8rFU",
       "streams": 2391174,
       "peak": 3,
       "weeks": 37
@@ -1979,7 +1979,7 @@
       "title": "Merry Christmas Darling - Spotify Singles Holiday",
       "artist": "NIKI",
       "spotifyId": "4ukTFyAEnLtqAYC1uw57aD",
-      "ytMusicId": "gVS_ZLBPEck",
+      "ytMusicId": "PB5c-KmxqQw",
       "streams": 2388502,
       "peak": 180,
       "weeks": 1
@@ -2034,7 +2034,7 @@
       "title": "Just Give Me a Reason (w/ Nate Ruess)",
       "artist": "P!nk",
       "spotifyId": "1mKXFLRA179hdOWQBwUk9e",
-      "ytMusicId": "gzxbkXL4p0M",
+      "ytMusicId": "a1pWN2ixeVY",
       "streams": 2365033,
       "peak": 5,
       "weeks": 34
@@ -2122,7 +2122,7 @@
       "title": "Hold On, We're Going Home (w/ Majid Jordan)",
       "artist": "Drake",
       "spotifyId": "6jdOi5U5LBzQrc4c1VT983",
-      "ytMusicId": "-HLGCKkDoPw",
+      "ytMusicId": "KnkDL9lkbX8",
       "streams": 2317780,
       "peak": 1,
       "weeks": 120
@@ -2144,7 +2144,7 @@
       "title": "O Holy Night - Spotify Singles Holiday",
       "artist": "Ravyn Lenae",
       "spotifyId": "7L3OGWgJMQdXSbY3zgUt1Q",
-      "ytMusicId": "Gu7emJu8HzQ",
+      "ytMusicId": "URWe6iI7nNk",
       "streams": 2315696,
       "peak": 102,
       "weeks": 2
