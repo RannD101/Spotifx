@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-30",
-  "lastUpdated": "2026-12-30T13:31:46.425Z",
+  "weekDate": "2026-12-31",
+  "lastUpdated": "2026-12-31T13:46:57.642Z",
   "tracks": [
     {
       "rank": 1,
@@ -43,7 +43,7 @@
       "title": "Jingle Bell Rock",
       "artist": "Bobby Helms",
       "spotifyId": "7vQbuQcyTflfCIOu3Uzzya",
-      "ytMusicId": "Qe1Bj7qIang",
+      "ytMusicId": "RNfL8JSw-1A",
       "streams": 56828834,
       "peak": 3,
       "weeks": 71
@@ -120,7 +120,7 @@
       "title": "It's Beginning to Look a Lot like Christmas",
       "artist": "Michael Bublé",
       "spotifyId": "1rv46mRwDqMEhOBZ7vODg3",
-      "ytMusicId": "Meh4tHXaaGM",
+      "ytMusicId": "EVctSiqceA0",
       "streams": 40586629,
       "peak": 6,
       "weeks": 78
@@ -285,7 +285,7 @@
       "title": "Run Rudolph Run - Single Version",
       "artist": "Chuck Berry",
       "spotifyId": "2pnPe4pJtq7689i5ydzvJJ",
-      "ytMusicId": "dOLozHKy_oU",
+      "ytMusicId": "I5WobqdDnbo",
       "streams": 22768751,
       "peak": 26,
       "weeks": 33
@@ -351,7 +351,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "5LUfDEATQHM",
+      "ytMusicId": "Vks_F7zFEYc",
       "streams": 21785542,
       "peak": 26,
       "weeks": 17
@@ -417,7 +417,7 @@
       "title": "Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet)",
       "artist": "Frank Sinatra",
       "spotifyId": "4kKdvXD0ez7jp1296JmAts",
-      "ytMusicId": "ChMVPOrVd1s",
+      "ytMusicId": "bxfkYaD7yMw",
       "streams": 20080395,
       "peak": 19,
       "weeks": 58
@@ -538,7 +538,7 @@
       "title": "Beauty And A Beat (w/ Nicki Minaj)",
       "artist": "Justin Bieber",
       "spotifyId": "6QFCMUUq1T2Vf5sFUXcuQ7",
-      "ytMusicId": "aWkPBCF8rFU",
+      "ytMusicId": "MaZ5UJWTw7A",
       "streams": 16920562,
       "peak": 1,
       "weeks": 42
@@ -736,7 +736,7 @@
       "title": "Just Give Me a Reason (w/ Nate Ruess)",
       "artist": "P!nk",
       "spotifyId": "1mKXFLRA179hdOWQBwUk9e",
-      "ytMusicId": "a1pWN2ixeVY",
+      "ytMusicId": "gzxbkXL4p0M",
       "streams": 15476957,
       "peak": 13,
       "weeks": 36
@@ -758,7 +758,7 @@
       "title": "This Christmas",
       "artist": "Donny Hathaway",
       "spotifyId": "7MSYSOobsombc1mbDWFxtD",
-      "ytMusicId": "pzDmt3n1beI",
+      "ytMusicId": "VcMWUArO8ak",
       "streams": 15420467,
       "peak": 69,
       "weeks": 8
@@ -769,7 +769,7 @@
       "title": "My Only Wish (This Year)",
       "artist": "Britney Spears",
       "spotifyId": "0YWUHZPJVg4iujddsJDwhM",
-      "ytMusicId": "dKvPd01UIx0",
+      "ytMusicId": "RhaMVUGGhwY",
       "streams": 15103899,
       "peak": 47,
       "weeks": 32
@@ -835,7 +835,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "U6kRYKvWF1E",
+      "ytMusicId": "RsGOiG0dsmk",
       "streams": 14589121,
       "peak": 71,
       "weeks": 10
@@ -1121,7 +1121,7 @@
       "title": "2000 Miles - Spotify Singles Holiday",
       "artist": "Freya Skye",
       "spotifyId": "1HftwnsmpwF97Q3hnbyYWg",
-      "ytMusicId": "DL0E1vBf3PQ",
+      "ytMusicId": "ZnTmn_bp4D8",
       "streams": 12557550,
       "peak": 102,
       "weeks": 1
@@ -1198,7 +1198,7 @@
       "title": "Starboy (w/ Daft Punk)",
       "artist": "The Weeknd",
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
-      "ytMusicId": "3_g2un5M350",
+      "ytMusicId": "x6ZJ6qHIv4M",
       "streams": 11864929,
       "peak": 1,
       "weeks": 339
@@ -1363,7 +1363,7 @@
       "title": "One Dance (w/ Wizkid, Kyla)",
       "artist": "Drake",
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
-      "ytMusicId": "9-dEHfSCZUQ",
+      "ytMusicId": "_iVdMOHp0OU",
       "streams": 11265917,
       "peak": 1,
       "weeks": 347
@@ -1517,7 +1517,7 @@
       "title": "COQUETA (w/ Grupo Frontera)",
       "artist": "Fuerza Regida",
       "spotifyId": "1PREzVLuDT6PSE9sej4wnV",
-      "ytMusicId": "fPczdTA1xU0",
+      "ytMusicId": "gcieKzDi3es",
       "streams": 10199440,
       "peak": 88,
       "weeks": 85
@@ -1682,7 +1682,7 @@
       "title": "Merry Christmas, Happy Holidays",
       "artist": "*NSYNC",
       "spotifyId": "15coTBAzEN1bOeipoNDZAR",
-      "ytMusicId": "lH-N1ZauGHc",
+      "ytMusicId": "kqJmXXWJBvU",
       "streams": 9715161,
       "peak": 109,
       "weeks": 11
@@ -1847,7 +1847,7 @@
       "title": "On The Floor (w/ Pitbull)",
       "artist": "Jennifer Lopez",
       "spotifyId": "3C0nOe05EIt1390bVABLyN",
-      "ytMusicId": "gDRL47NzG5o",
+      "ytMusicId": "cz7u97Zrfbo",
       "streams": 9255953,
       "peak": 25,
       "weeks": 31
@@ -1913,7 +1913,7 @@
       "title": "Let Me Love You (w/ Justin Bieber)",
       "artist": "DJ Snake",
       "spotifyId": "4pdPtRcBmOSQDlJ3Fk945m",
-      "ytMusicId": "rJ0D1GbDq1Q",
+      "ytMusicId": "tMOeLkY_610",
       "streams": 9075805,
       "peak": 2,
       "weeks": 157
@@ -2177,7 +2177,7 @@
       "title": "Umbrella (w/ JAŸ-Z)",
       "artist": "Rihanna",
       "spotifyId": "2yPoXCs7BSIUrucMdK5PzV",
-      "ytMusicId": "xXD5tltX9Pg",
+      "ytMusicId": "xv4aMLX3-qo",
       "streams": 8600389,
       "peak": 59,
       "weeks": 33
