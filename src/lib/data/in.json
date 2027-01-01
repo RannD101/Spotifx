@@ -1,8 +1,8 @@
 {
   "country": "in",
   "countryName": "India",
-  "weekDate": "2026-12-31",
-  "lastUpdated": "2026-12-31T13:50:13.454Z",
+  "weekDate": "2027-01-01",
+  "lastUpdated": "2027-01-01T14:22:38.405Z",
   "tracks": [
     {
       "rank": 1,
@@ -153,7 +153,7 @@
       "title": "Kya Baat Hai (w/ Manisha Sharma, Pranjal Dahiya)",
       "artist": "Bintu Pabra",
       "spotifyId": "2JRQKYef8GeElIqRgxUhQQ",
-      "ytMusicId": "-EqcIg6EA1c",
+      "ytMusicId": "ZwrJx8W0dRk",
       "streams": 0,
       "peak": 14,
       "weeks": 4
@@ -285,7 +285,7 @@
       "title": "Barbaad (From \"Saiyaara\") (w/ Jubin Nautiyal)",
       "artist": "The Rish",
       "spotifyId": "7Csa4PStpuYIfUqNMKQ4V8",
-      "ytMusicId": "LFRqLdFoquI",
+      "ytMusicId": "H8-yZ6kVLog",
       "streams": 0,
       "peak": 5,
       "weeks": 75
@@ -329,7 +329,7 @@
       "title": "LAAVAN (w/ Mofusion)",
       "artist": "Jasmine Sandlas",
       "spotifyId": "0RWLe6Dx5cWyPuB1sw6eWf",
-      "ytMusicId": "nXrFeFW0YoM",
+      "ytMusicId": "SBrs9-Xb2dk",
       "streams": 0,
       "peak": 30,
       "weeks": 31
@@ -505,7 +505,7 @@
       "title": "Teri Meri Kahaani (w/ Manoj Yadav, Arijit Singh)",
       "artist": "Palak Muchhal",
       "spotifyId": "0zQfcBB4obvYUrUNITmyyf",
-      "ytMusicId": "TiP72S9tf7o",
+      "ytMusicId": "mQwR-GYCX5c",
       "streams": 0,
       "peak": 46,
       "weeks": 34
@@ -604,7 +604,7 @@
       "title": "For A Reason (w/ Ikky)",
       "artist": "Karan Aujla",
       "spotifyId": "0cYohCh24y1aMjJmcS9RBl",
-      "ytMusicId": "BdZE2ab9vrU",
+      "ytMusicId": "cWIGUPQqnSk",
       "streams": 0,
       "peak": 2,
       "weeks": 70
@@ -615,7 +615,7 @@
       "title": "Jhol (w/ Annural Khalid)",
       "artist": "Maanu",
       "spotifyId": "4XTgFBxBHN6var1BzAgE1m",
-      "ytMusicId": "D5v0P2-WLSo",
+      "ytMusicId": "Ha4fSclVanI",
       "streams": 0,
       "peak": 1,
       "weeks": 48
@@ -637,7 +637,7 @@
       "title": "Kabze (w/ Shiva Choudhary, Sihag Muzik)",
       "artist": "Bintu Pabra",
       "spotifyId": "4zJubmn8R2hYZuhR0CGBIr",
-      "ytMusicId": "6U7TU1RI3oE",
+      "ytMusicId": "33C6Nc3GP1M",
       "streams": 0,
       "peak": 57,
       "weeks": 23
@@ -681,7 +681,7 @@
       "title": "Saiyaara (w/ Faheem Abdullah, Arslan Nizami, Irshad Kamil)",
       "artist": "Tanishk Bagchi",
       "spotifyId": "5SSZtFWdrmFV4MxtlRA13N",
-      "ytMusicId": "ReIxyMeMz0k",
+      "ytMusicId": "Hd4uZ5-2jpQ",
       "streams": 0,
       "peak": 2,
       "weeks": 62
@@ -769,7 +769,7 @@
       "title": "Shararat (w/ Madhubanti Bagchi, Jasmine Sandlas)",
       "artist": "Shashwat Sachdev",
       "spotifyId": "0R7grQWU1dRxiOQGIqZm0Z",
-      "ytMusicId": "NGuOavBmdn8",
+      "ytMusicId": "LTAWQU2MvYg",
       "streams": 0,
       "peak": 7,
       "weeks": 54
@@ -791,7 +791,7 @@
       "title": "Humnava Mere (w/ Rocky - Shiv)",
       "artist": "Jubin Nautiyal",
       "spotifyId": "0loZn1c5heXie7OAtvK6nH",
-      "ytMusicId": "n9qQiuwBywU",
+      "ytMusicId": "GDJhlZuGBjw",
       "streams": 0,
       "peak": 66,
       "weeks": 165
@@ -1033,7 +1033,7 @@
       "title": "Sheesha (w/ Swara Verma)",
       "artist": "Mitta Ror",
       "spotifyId": "412poAqbwD8OC0dYD1nBkV",
-      "ytMusicId": "MgAxmXANbJU",
+      "ytMusicId": "dPu3tdsUSVM",
       "streams": 0,
       "peak": 2,
       "weeks": 49
@@ -1121,7 +1121,7 @@
       "title": "Burst Mode (w/ Shiva Choudhary, Sihag Muzik)",
       "artist": "Bintu Pabra",
       "spotifyId": "0Mgpb1TyLszX7Ki5OB4xN9",
-      "ytMusicId": "URJSWaQjrHI",
+      "ytMusicId": "cuEJzlQhnaU",
       "streams": 0,
       "peak": 102,
       "weeks": 4
@@ -1627,7 +1627,7 @@
       "title": "Sanam Re (w/ Arijit Singh)",
       "artist": "Mithoon",
       "spotifyId": "0CVfovmUv7BnemOyTtOcbL",
-      "ytMusicId": "4wbdPFvJ3ew",
+      "ytMusicId": "1vVGjAonhEA",
       "streams": 0,
       "peak": 131,
       "weeks": 31
@@ -1858,7 +1858,7 @@
       "title": "Kalank - Title Track (w/ Arijit Singh)",
       "artist": "Pritam",
       "spotifyId": "7G5wpuR61ABrT7R1snos7C",
-      "ytMusicId": "ilz0LS8HKNI",
+      "ytMusicId": "if7X8G9c3t0",
       "streams": 0,
       "peak": 80,
       "weeks": 127
@@ -1935,7 +1935,7 @@
       "title": "Tera Chehra (w/ Arijit Singh)",
       "artist": "Himesh Reshammiya",
       "spotifyId": "0fU73va0bnroitbOzudBU4",
-      "ytMusicId": "OTMlipnqMyA",
+      "ytMusicId": "VMmLBjcEXrM",
       "streams": 0,
       "peak": 68,
       "weeks": 58
@@ -2166,7 +2166,7 @@
       "title": "Tera Mera Rishta (w/ Mustafa Zahid)",
       "artist": "Pritam",
       "spotifyId": "23T4WcVkvuaAEOgXr848i1",
-      "ytMusicId": "XA_uBJjutgc",
+      "ytMusicId": "W-lNov5mnZw",
       "streams": 0,
       "peak": 12,
       "weeks": 26

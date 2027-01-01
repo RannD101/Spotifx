@@ -1,8 +1,8 @@
 {
   "country": "us",
   "countryName": "United States",
-  "weekDate": "2026-12-31",
-  "lastUpdated": "2026-12-31T13:51:40.055Z",
+  "weekDate": "2027-01-01",
+  "lastUpdated": "2027-01-01T14:24:00.462Z",
   "tracks": [
     {
       "rank": 1,
@@ -43,7 +43,7 @@
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "spotifyId": "0bYg9bo50gSsH3LtXe2SQn",
-      "ytMusicId": "fRyhqobl0sk",
+      "ytMusicId": "",
       "streams": 17972252,
       "peak": 1,
       "weeks": 102
@@ -208,7 +208,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "Vks_F7zFEYc",
+      "ytMusicId": "jb7_OnIFIvw",
       "streams": 9157587,
       "peak": 17,
       "weeks": 30
@@ -241,7 +241,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "Dz74ZbJDHdM",
       "streams": 8400386,
       "peak": 13,
       "weeks": 14
@@ -263,7 +263,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "8gWHlHWIaRQ",
+      "ytMusicId": "Z0L08O6w-wo",
       "streams": 8223983,
       "peak": 24,
       "weeks": 33
@@ -384,7 +384,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "RsGOiG0dsmk",
+      "ytMusicId": "iPi9PSU589k",
       "streams": 6958009,
       "peak": 35,
       "weeks": 40
@@ -615,7 +615,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "ZD3r5yYKg0U",
+      "ytMusicId": "_36q_36qyDk",
       "streams": 4837399,
       "peak": 56,
       "weeks": 4
@@ -1066,7 +1066,7 @@
       "title": "Frosty The Snowman",
       "artist": "Ella Fitzgerald",
       "spotifyId": "65irrLqfCMRiO3p87P4C0D",
-      "ytMusicId": "rdqJMOS1EHk",
+      "ytMusicId": "lVSQnn7asKs",
       "streams": 3248924,
       "peak": 78,
       "weeks": 11
@@ -1110,7 +1110,7 @@
       "title": "Run Rudolph Run - Spotify Singles Holiday",
       "artist": "Mark Ambor",
       "spotifyId": "6pheMGrfMwwnypqafU7d4k",
-      "ytMusicId": "LF70KJYYbuc",
+      "ytMusicId": "2M7ZGGN07_0",
       "streams": 3190591,
       "peak": 42,
       "weeks": 10
@@ -1132,7 +1132,7 @@
       "title": "You're A Mean One, Mr. Grinch (w/ Boris Karloff)",
       "artist": "Thurl Ravenscroft",
       "spotifyId": "4qP2V09IpTct5A1ZSnr1zh",
-      "ytMusicId": "cGSneujgGT8",
+      "ytMusicId": "c73TDM_YAyA",
       "streams": 3132402,
       "peak": 99,
       "weeks": 7
@@ -1528,7 +1528,7 @@
       "title": "It's Beginning To Look Like Christmas",
       "artist": "Bing Crosby",
       "spotifyId": "44mYhOVgerj2qPjkGDVA6n",
-      "ytMusicId": "Koz5ofCptJw",
+      "ytMusicId": "sWuJ5RHlaUo",
       "streams": 2637157,
       "peak": 113,
       "weeks": 4
@@ -1704,7 +1704,7 @@
       "title": "A Marshmallow World",
       "artist": "Darlene Love",
       "spotifyId": "3Qervg7n4iuSBqH7Moc6Wn",
-      "ytMusicId": "",
+      "ytMusicId": "XK7801ZqQB4",
       "streams": 2531861,
       "peak": 155,
       "weeks": 2
@@ -1726,7 +1726,7 @@
       "title": "I'll Be Home For Christmas - Single Version",
       "artist": "Bing Crosby",
       "spotifyId": "1fjOitI0vZ41P63p1MQLcc",
-      "ytMusicId": "MgaynmY4BNM",
+      "ytMusicId": "7OvPYw0HXCY",
       "streams": 2522374,
       "peak": 143,
       "weeks": 6
@@ -1814,7 +1814,7 @@
       "title": "Rudolph the Red-Nosed Reindeer",
       "artist": "Gene Autry",
       "spotifyId": "1dtIaSlyrLI04sqYa8nLyN",
-      "ytMusicId": "ZijPRe-L_WQ",
+      "ytMusicId": "nZeyY0NSTW4",
       "streams": 2463700,
       "peak": 157,
       "weeks": 6
@@ -1880,7 +1880,7 @@
       "title": "Power Trip (w/ Miguel)",
       "artist": "J. Cole",
       "spotifyId": "2uwnP6tZVVmTovzX5ELooy",
-      "ytMusicId": "oOpphKu89ps",
+      "ytMusicId": "T3bbIN_hNQ4",
       "streams": 2433337,
       "peak": 9,
       "weeks": 61
@@ -1924,7 +1924,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 2411350,
       "peak": 60,
       "weeks": 124
@@ -1979,7 +1979,7 @@
       "title": "Merry Christmas Darling - Spotify Singles Holiday",
       "artist": "NIKI",
       "spotifyId": "4ukTFyAEnLtqAYC1uw57aD",
-      "ytMusicId": "4w7w8JwCP90",
+      "ytMusicId": "S7WDzML8nt0",
       "streams": 2388502,
       "peak": 180,
       "weeks": 1
@@ -2122,7 +2122,7 @@
       "title": "Hold On, We're Going Home (w/ Majid Jordan)",
       "artist": "Drake",
       "spotifyId": "6jdOi5U5LBzQrc4c1VT983",
-      "ytMusicId": "sbLqX7cUKoM",
+      "ytMusicId": "KnkDL9lkbX8",
       "streams": 2317780,
       "peak": 1,
       "weeks": 120

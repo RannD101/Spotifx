@@ -1,8 +1,8 @@
 {
   "country": "global",
   "countryName": "Global",
-  "weekDate": "2026-12-31",
-  "lastUpdated": "2026-12-31T13:46:57.642Z",
+  "weekDate": "2027-01-01",
+  "lastUpdated": "2027-01-01T14:19:26.019Z",
   "tracks": [
     {
       "rank": 1,
@@ -21,7 +21,7 @@
       "title": "All I Want for Christmas Is You",
       "artist": "Mariah Carey",
       "spotifyId": "0bYg9bo50gSsH3LtXe2SQn",
-      "ytMusicId": "fRyhqobl0sk",
+      "ytMusicId": "",
       "streams": 74404577,
       "peak": 1,
       "weeks": 100
@@ -175,7 +175,7 @@
       "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono)",
       "artist": "John Lennon",
       "spotifyId": "27RYrbL6S02LNVhDWVl38b",
-      "ytMusicId": "8gWHlHWIaRQ",
+      "ytMusicId": "Z0L08O6w-wo",
       "streams": 32281792,
       "peak": 16,
       "weeks": 32
@@ -351,7 +351,7 @@
       "title": "Please Come Home for Christmas - Eagles 2013 Remaster",
       "artist": "Eagles",
       "spotifyId": "3QIoEi8Enr9uHffwInGIsC",
-      "ytMusicId": "Vks_F7zFEYc",
+      "ytMusicId": "jb7_OnIFIvw",
       "streams": 21785542,
       "peak": 26,
       "weeks": 17
@@ -560,7 +560,7 @@
       "title": "White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",
       "artist": "Bing Crosby",
       "spotifyId": "3XsaSIPWvM61RIFfeb0BBR",
-      "ytMusicId": "4pckTiyVTcI",
+      "ytMusicId": "Dz74ZbJDHdM",
       "streams": 16843906,
       "peak": 25,
       "weeks": 11
@@ -835,7 +835,7 @@
       "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
       "artist": "Gene Autry",
       "spotifyId": "25leEEaz1gIpp7o21Fqyjo",
-      "ytMusicId": "RsGOiG0dsmk",
+      "ytMusicId": "iPi9PSU589k",
       "streams": 14589121,
       "peak": 71,
       "weeks": 10
@@ -1253,7 +1253,7 @@
       "title": "Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",
       "artist": "El Bogueto",
       "spotifyId": "56V7nzrqr6Sq1uFym4odwa",
-      "ytMusicId": "6sE5F9Y8f1o",
+      "ytMusicId": "kqjnBV31mqA",
       "streams": 11702362,
       "peak": 47,
       "weeks": 27
@@ -1473,7 +1473,7 @@
       "title": "Smells Like Teen Spirit - Remastered",
       "artist": "Nirvana",
       "spotifyId": "0gucTLf7trAf37Ua1uAyAu",
-      "ytMusicId": "7TDeBi34OtE",
+      "ytMusicId": "9iAs7ockT38",
       "streams": 10459367,
       "peak": 73,
       "weeks": 143
@@ -1726,7 +1726,7 @@
       "title": "Joy To The World - Remastered 1999",
       "artist": "Nat King Cole",
       "spotifyId": "65YvxGS3GVnqDFjLCt5HUV",
-      "ytMusicId": "ZD3r5yYKg0U",
+      "ytMusicId": "_36q_36qyDk",
       "streams": 9640455,
       "peak": 157,
       "weeks": 1
@@ -1935,7 +1935,7 @@
       "title": "Sexo Nama (w/ De La Rose)",
       "artist": "Anuel AA",
       "spotifyId": "0quNm8c3QIzX86qnIXp5in",
-      "ytMusicId": "CgbVAxKF-bk",
+      "ytMusicId": "LniBpIyPqNU",
       "streams": 9028241,
       "peak": 45,
       "weeks": 4
